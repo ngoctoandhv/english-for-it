@@ -7,7 +7,7 @@ return if Rails.env.test?
 status = Rails.env.development? ? "published" : "draft"
 
 # Vocabulary comes in batches (one file per batch); categories, words and collections are merged before importing.
-data = %w[it_vocabulary it_vocabulary_2 it_vocabulary_3 it_vocabulary_4].map { |f| YAML.load_file(Rails.root.join("db/seeds/#{f}.yml")) }
+data = %w[it_vocabulary it_vocabulary_2 it_vocabulary_3 it_vocabulary_4 it_vocabulary_5].map { |f| YAML.load_file(Rails.root.join("db/seeds/#{f}.yml")) }
           .each_with_object({ "categories" => [], "words" => [], "collections" => [] }) { |d, all| all.each_key { |k| all[k].concat(d.fetch(k, [])) } }
 
 category_levels = data["categories"].to_h { |c| [ c["slug"], c["level"] ] }
@@ -74,6 +74,16 @@ scenarios["scenarios"].each_with_index do |s, i|
   rec.scenario_dialogues.where("position >= ?", s["lines"].size).destroy_all
 end
 puts "Seeded #{ItScenario.count} scenarios"
+
+interview = YAML.load_file(Rails.root.join("db/seeds/interview.yml"))
+interview["questions"].each_with_index do |q, i|
+  rec = InterviewQuestion.find_or_initialize_by(slug: q["slug"])
+  rec.assign_attributes(track: q["track"], seniorities: q["seniorities"], question_en: q["q"], question_vi: q["q_vi"], tips_vi: q["tips"],
+                        answer_en: q["answer"].strip, answer_vi: q["answer_vi"].strip, key_phrases: q["phrases"], position: i)
+  rec.status = status if rec.new_record?
+  rec.save!
+end
+puts "Seeded #{InterviewQuestion.count} interview questions"
 
 path = YAML.load_file(Rails.root.join("db/seeds/path.yml"))
 path["units"].each_with_index do |u, i|

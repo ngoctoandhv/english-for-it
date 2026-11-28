@@ -48,3 +48,20 @@ export function compareSpeech(target: string, heard: string): SpeechComparison {
   const extra = said.filter((_, j) => !used.has(j)).map((s) => s.raw.replace(/[^\p{L}\p{N}']/gu, "")).filter(Boolean);
   return { score: n === 0 ? 0 : Math.round((hit.size * 100) / n), words, extra };
 }
+
+/** Words of a text as normalised tokens ("I'm" becomes "i am"), for phrase matching. */
+export function tokens(text: string): string[] {
+  return text.split(/\s+/).flatMap(normalise);
+}
+
+/**
+ * Which key phrases appear in what the learner said, in order, ignoring case, punctuation and contractions.
+ * Used to show which useful interview phrases an answer already contains.
+ */
+export function phrasesUsed(transcript: string, phrases: string[]): { phrase: string; used: boolean }[] {
+  const said = ` ${tokens(transcript).join(" ")} `;
+  return phrases.map((phrase) => {
+    const p = tokens(phrase).join(" ");
+    return { phrase, used: p.length > 0 && said.includes(` ${p} `) };
+  });
+}

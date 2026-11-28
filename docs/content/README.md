@@ -64,3 +64,12 @@ Current spread of published words: A1 40, A2 106, B1 112, B2 36. A1 and B2 are t
 presenting and writing), 97 entries. Plus 2 A1 and 2 B2 listening lessons, 2 A1 and 2 B2 scenarios, and 6 path units.
 Totals: about 385 words and phrases (A1 90, A2 106, B1 112, B2 77), 20 listening lessons, 21 scenarios, 30 path units (A1 8, A2 7, B1 8, B2 7).
 Voice files generated with Kokoro. DRAFT: needs a native speaker's review; the CEFR levels are estimates.
+
+## Interview preparation (2026-11-28)
+- `api/db/seeds/interview.yml`: 60 common interview questions with Vietnamese tips, model answers (EN/VI) and key phrases. Tracks: general/behavioral 14,
+  JavaScript 7, React 6, Vue 4, HTML/CSS & web 4, database 6, Ruby on Rails 6, API 4, OOP 5, system design 4. By seniority: intern 20, fresher 37, junior 51, senior 41
+  (a question can belong to several levels).
+- `it_vocabulary_5.yml`: 45 interview words (interview language, frontend, backend, OOP).
+- 6 mock-interview scenarios (fresher, behavioral, frontend, backend, OOP, senior system design), 2 interview listening lessons, and 6 path units with audience `interview`.
+- The content spec checks every key phrase appears in its model answer, every track is covered and each seniority has at least 15 questions.
+- DRAFT: model answers are examples, not the only correct answers. Technical content should be checked by a senior engineer; English by a native speaker.

@@ -1,0 +1,555 @@
+# DRAFT interview question bank, not yet reviewed by a native speaker or a senior engineer.
+# track: general | javascript | react | vue | web | database | ruby | api | oop | system_design
+# seniorities: intern | fresher | junior | senior (the levels where the question is commonly asked)
+# phrases: key phrases a good answer uses; each one appears in the model answer.
+questions:
+  # ---------------- General / behavioral ----------------
+  - slug: tell-me-about-yourself
+    track: general
+    seniorities: [intern, fresher, junior, senior]
+    q: "Tell me about yourself."
+    q_vi: "Hãy giới thiệu về bản thân bạn."
+    tips: "Trả lời trong 60–90 giây theo công thức Hiện tại → Quá khứ → Tương lai: bạn đang làm gì, kinh nghiệm nổi bật nào liên quan đến vị trí, và vì sao bạn muốn công việc này. Không kể chuyện gia đình hay đọc lại CV."
+    answer: "I'm a backend developer with three years of experience, mostly with Ruby on Rails and PostgreSQL. In my current role, I work on a payment platform, and recently I led the work to cut our API response time by forty percent. Before that, I built internal tools for a logistics company. I'm now looking for a team where I can work on larger systems and keep growing, which is why this role caught my attention."
+    answer_vi: "Tôi là lập trình viên backend với ba năm kinh nghiệm, chủ yếu dùng Ruby on Rails và PostgreSQL. Ở vị trí hiện tại, tôi làm việc trên một nền tảng thanh toán, và gần đây tôi dẫn dắt việc giảm bốn mươi phần trăm thời gian phản hồi của API. Trước đó, tôi xây dựng các công cụ nội bộ cho một công ty logistics. Giờ tôi đang tìm một nhóm nơi tôi có thể làm việc với hệ thống lớn hơn và tiếp tục phát triển, đó là lý do vị trí này thu hút tôi."
+    phrases: ["years of experience", "in my current role", "I led", "I'm now looking for"]
+  - slug: why-do-you-want-to-work-here
+    track: general
+    seniorities: [intern, fresher, junior, senior]
+    q: "Why do you want to work here?"
+    q_vi: "Vì sao bạn muốn làm việc ở đây?"
+    tips: "Tìm hiểu công ty trước: sản phẩm, công nghệ, văn hóa. Nêu 2 lý do cụ thể gắn với bạn (kỹ năng, mục tiêu). Tránh chỉ nói về lương hay vị trí văn phòng."
+    answer: "I've used your product for a while, and I like how simple you make a complex process. I also read your engineering blog about moving to microservices, and that is exactly the kind of problem I want to work on. My experience with APIs and performance fits what the team needs, and I'd learn a lot from the people here."
+    answer_vi: "Tôi đã dùng sản phẩm của công ty một thời gian, và tôi thích cách các bạn làm cho một quy trình phức tạp trở nên đơn giản. Tôi cũng đọc bài blog kỹ thuật về việc chuyển sang microservices, và đó chính là loại vấn đề tôi muốn làm. Kinh nghiệm về API và hiệu năng của tôi phù hợp với nhu cầu của nhóm, và tôi sẽ học được nhiều từ mọi người ở đây."
+    phrases: ["I've used your product", "exactly the kind of problem", "fits what the team needs"]
+  - slug: greatest-strength
+    track: general
+    seniorities: [intern, fresher, junior, senior]
+    q: "What is your greatest strength?"
+    q_vi: "Điểm mạnh lớn nhất của bạn là gì?"
+    tips: "Chọn một điểm mạnh liên quan đến công việc và chứng minh bằng một ví dụ có kết quả cụ thể. Một điểm mạnh có ví dụ tốt hơn năm điểm mạnh nói chung chung."
+    answer: "I think my greatest strength is debugging difficult problems. For example, last year our checkout failed randomly for some users. I reproduced it by checking the logs, found a race condition in the payment step and fixed it. Since then, the team often asks me to help with tricky bugs."
+    answer_vi: "Tôi nghĩ điểm mạnh lớn nhất của tôi là gỡ lỗi những vấn đề khó. Ví dụ, năm ngoái trang thanh toán bị lỗi ngẫu nhiên với một số người dùng. Tôi tái hiện lỗi bằng cách xem log, tìm ra một race condition ở bước thanh toán và sửa nó. Từ đó, nhóm thường nhờ tôi hỗ trợ những lỗi khó."
+    phrases: ["my greatest strength is", "for example", "since then"]
+  - slug: greatest-weakness
+    track: general
+    seniorities: [intern, fresher, junior, senior]
+    q: "What is your greatest weakness?"
+    q_vi: "Điểm yếu lớn nhất của bạn là gì?"
+    tips: "Nêu một điểm yếu thật nhưng không phải kỹ năng cốt lõi của vị trí, rồi nói bạn đang cải thiện thế nào. Tránh câu sáo rỗng kiểu 'tôi quá cầu toàn'."
+    answer: "I used to find it hard to say no, so I sometimes took on too many tasks and worked late. I'm working on it by writing down my priorities every morning and telling my lead early when a new request will affect a deadline. It has made my estimates much more realistic."
+    answer_vi: "Trước đây tôi khó từ chối, nên đôi khi nhận quá nhiều việc và làm muộn. Tôi đang cải thiện bằng cách ghi ra các ưu tiên mỗi sáng và báo sớm cho trưởng nhóm khi một yêu cầu mới ảnh hưởng đến hạn chót. Nhờ vậy, ước lượng của tôi thực tế hơn nhiều."
+    phrases: ["I used to", "I'm working on it", "it has made"]
+  - slug: tell-me-about-a-conflict
+    track: general
+    seniorities: [fresher, junior, senior]
+    q: "Tell me about a time you disagreed with a teammate."
+    q_vi: "Hãy kể về một lần bạn bất đồng với đồng nghiệp."
+    tips: "Dùng phương pháp STAR: Situation (bối cảnh), Task (nhiệm vụ), Action (bạn đã làm gì), Result (kết quả). Tập trung vào cách bạn lắng nghe và giải quyết, không đổ lỗi cho người khác."
+    answer: "In one project, a teammate wanted to add a new library for date handling, and I thought it was too heavy. Instead of arguing in the pull request, I suggested a short call. We compared bundle size and the features we really needed. In the end, we used a smaller library, and we agreed to write down our reasons in the team's decision log."
+    answer_vi: "Trong một dự án, một đồng nghiệp muốn thêm một thư viện mới để xử lý ngày tháng, còn tôi nghĩ nó quá nặng. Thay vì tranh luận trong pull request, tôi đề nghị một cuộc gọi ngắn. Chúng tôi so sánh kích thước gói và những tính năng thật sự cần. Cuối cùng, chúng tôi dùng một thư viện nhỏ hơn, và thống nhất ghi lại lý do trong nhật ký quyết định của nhóm."
+    phrases: ["instead of arguing", "I suggested", "we compared", "in the end"]
+  - slug: tell-me-about-a-failure
+    track: general
+    seniorities: [fresher, junior, senior]
+    q: "Tell me about a mistake you made and what you learned."
+    q_vi: "Hãy kể về một sai lầm bạn đã mắc phải và bạn học được gì."
+    tips: "Chọn một sai lầm thật, có hậu quả vừa phải. Nhận trách nhiệm, nói bạn đã khắc phục ra sao và thay đổi gì để không lặp lại. Phần 'bài học' quan trọng hơn bản thân sai lầm."
+    answer: "Early in my career, I ran a database migration on production without testing it on a copy of the real data. It locked a large table for ten minutes. I took responsibility, helped the team roll it back and wrote a checklist for migrations. Since then, I always test risky migrations on staging with production-sized data."
+    answer_vi: "Khi mới đi làm, tôi chạy một migration cơ sở dữ liệu trên production mà không thử trên bản sao dữ liệu thật. Nó khóa một bảng lớn trong mười phút. Tôi nhận trách nhiệm, giúp nhóm hoàn tác và viết một danh sách kiểm tra cho các migration. Từ đó, tôi luôn thử các migration rủi ro trên staging với dữ liệu cỡ production."
+    phrases: ["I took responsibility", "roll it back", "since then, I always"]
+  - slug: tight-deadline
+    track: general
+    seniorities: [fresher, junior, senior]
+    q: "How do you handle a tight deadline?"
+    q_vi: "Bạn xử lý thế nào khi hạn chót quá gấp?"
+    tips: "Cho thấy bạn biết ưu tiên và giao tiếp sớm: chia nhỏ việc, làm phần quan trọng nhất trước, báo rủi ro sớm cho các bên. Nên kèm một ví dụ ngắn."
+    answer: "First, I break the work into small tasks and agree with my lead on what must be ready and what can wait. Then I focus on the most important part first and share progress every day. If I see a risk, I raise it early instead of on the last day. Last quarter, this helped us release a key feature on time by moving two small items to the next sprint."
+    answer_vi: "Trước tiên, tôi chia công việc thành các phần nhỏ và thống nhất với trưởng nhóm phần nào bắt buộc phải xong và phần nào có thể đợi. Sau đó tôi tập trung làm phần quan trọng nhất trước và cập nhật tiến độ mỗi ngày. Nếu thấy rủi ro, tôi báo sớm thay vì đợi đến ngày cuối. Quý trước, cách này giúp chúng tôi phát hành một tính năng quan trọng đúng hạn bằng cách dời hai việc nhỏ sang sprint sau."
+    phrases: ["break the work into", "the most important part first", "raise it early"]
+  - slug: why-are-you-leaving
+    track: general
+    seniorities: [junior, senior]
+    q: "Why are you leaving your current job?"
+    q_vi: "Vì sao bạn rời công việc hiện tại?"
+    tips: "Luôn tích cực, nhìn về phía trước: bạn đang tìm điều gì (thử thách, công nghệ, môi trường), không chê công ty cũ hay sếp cũ."
+    answer: "I've learned a lot in my current company, and I'm thankful for that. But the product is now stable, and most of my work is maintenance. I'm looking for a role with bigger technical challenges, and your team is building exactly that."
+    answer_vi: "Tôi đã học được rất nhiều ở công ty hiện tại và tôi biết ơn điều đó. Nhưng sản phẩm giờ đã ổn định, và phần lớn công việc của tôi là bảo trì. Tôi đang tìm một vị trí có thử thách kỹ thuật lớn hơn, và nhóm của các bạn đang xây dựng đúng điều đó."
+    phrases: ["I've learned a lot", "I'm looking for a role", "bigger technical challenges"]
+  - slug: five-years
+    track: general
+    seniorities: [intern, fresher, junior]
+    q: "Where do you see yourself in five years?"
+    q_vi: "Bạn thấy mình ở đâu sau năm năm nữa?"
+    tips: "Cho thấy bạn có định hướng phát triển phù hợp với vị trí (chuyên sâu kỹ thuật hoặc dẫn dắt nhóm), nhưng không nói như thể bạn sẽ rời công ty sớm."
+    answer: "In five years, I'd like to be a strong senior engineer who can design systems, not just write features. I also want to help newer developers grow, maybe by mentoring or leading a small team. I think this role is a good step in that direction."
+    answer_vi: "Sau năm năm, tôi muốn trở thành một kỹ sư senior vững vàng, có thể thiết kế hệ thống chứ không chỉ viết tính năng. Tôi cũng muốn giúp các lập trình viên mới phát triển, có thể bằng cách hướng dẫn hoặc dẫn dắt một nhóm nhỏ. Tôi nghĩ vị trí này là một bước tốt theo hướng đó."
+    phrases: ["in five years", "I'd like to be", "a good step in that direction"]
+  - slug: questions-for-us
+    track: general
+    seniorities: [intern, fresher, junior, senior]
+    q: "Do you have any questions for us?"
+    q_vi: "Bạn có câu hỏi nào cho chúng tôi không?"
+    tips: "Luôn chuẩn bị 2–3 câu hỏi. Hỏi về công việc hằng ngày, cách nhóm làm việc, cách đánh giá thành công. Không hỏi những điều đã có trên website."
+    answer: "Yes, thank you. Could you tell me what a typical week looks like for this team? I'd also like to know how you review code and share knowledge. And what would success look like for this role in the first three months?"
+    answer_vi: "Vâng, cảm ơn anh chị. Anh chị có thể cho tôi biết một tuần làm việc điển hình của nhóm như thế nào không? Tôi cũng muốn biết nhóm review code và chia sẻ kiến thức ra sao. Và thành công của vị trí này trong ba tháng đầu sẽ trông như thế nào?"
+    phrases: ["could you tell me", "what a typical week looks like", "what would success look like"]
+  - slug: learning-new-technology
+    track: general
+    seniorities: [intern, fresher, junior]
+    q: "How do you learn a new technology?"
+    q_vi: "Bạn học một công nghệ mới như thế nào?"
+    tips: "Mô tả quy trình cụ thể: đọc tài liệu chính thức, làm một dự án nhỏ, đọc mã nguồn hoặc hỏi người có kinh nghiệm. Kèm ví dụ một công nghệ bạn đã tự học."
+    answer: "I usually start with the official documentation and a small project, because building something shows me what I don't understand. When I learned React, I built a simple todo app first and then rewrote one page of our internal tool. I also read other people's code and ask questions in code reviews."
+    answer_vi: "Tôi thường bắt đầu với tài liệu chính thức và một dự án nhỏ, vì việc xây dựng thứ gì đó cho tôi thấy mình chưa hiểu chỗ nào. Khi học React, tôi làm một ứng dụng todo đơn giản trước rồi viết lại một trang của công cụ nội bộ. Tôi cũng đọc mã của người khác và đặt câu hỏi trong các buổi review code."
+    phrases: ["the official documentation", "a small project", "ask questions"]
+  - slug: salary-expectations
+    track: general
+    seniorities: [fresher, junior, senior]
+    q: "What are your salary expectations?"
+    q_vi: "Mức lương mong muốn của bạn là bao nhiêu?"
+    tips: "Tìm hiểu mặt bằng lương trước. Đưa ra một khoảng dựa trên kinh nghiệm và thị trường, và cho thấy bạn quan tâm đến toàn bộ gói phúc lợi chứ không chỉ con số."
+    answer: "Based on my experience and what I've seen for similar roles, I'm looking for a range of twenty-five to thirty million dong per month. That said, I'm open to discussing it, because the learning opportunities and the benefits matter to me as well."
+    answer_vi: "Dựa trên kinh nghiệm của tôi và mức lương tôi thấy ở các vị trí tương tự, tôi mong muốn trong khoảng hai mươi lăm đến ba mươi triệu đồng mỗi tháng. Dù vậy, tôi sẵn sàng trao đổi thêm, vì cơ hội học hỏi và các phúc lợi cũng quan trọng với tôi."
+    phrases: ["based on my experience", "a range of", "I'm open to discussing it"]
+  - slug: mentoring-juniors
+    track: general
+    seniorities: [senior]
+    q: "How do you help junior developers grow?"
+    q_vi: "Bạn giúp các lập trình viên junior phát triển như thế nào?"
+    tips: "Ở cấp senior, nhà tuyển dụng muốn thấy bạn nâng cả nhóm lên. Nói về cách review code mang tính hướng dẫn, pair programming, giao việc vừa sức và cho phản hồi thường xuyên, kèm ví dụ cụ thể."
+    answer: "I try to give them real ownership of small features, with clear goals. In code reviews, I explain the reason behind a comment instead of just asking for a change. We also pair for an hour each week on something they find hard. One junior I mentored now leads our frontend testing work."
+    answer_vi: "Tôi cố gắng giao cho họ quyền làm chủ thật sự với các tính năng nhỏ, với mục tiêu rõ ràng. Khi review code, tôi giải thích lý do đằng sau một nhận xét thay vì chỉ yêu cầu sửa. Mỗi tuần chúng tôi cũng làm việc cặp một giờ về điều họ thấy khó. Một bạn junior tôi từng hướng dẫn giờ đang dẫn dắt mảng kiểm thử frontend."
+    phrases: ["real ownership", "explain the reason behind", "pair for an hour"]
+  - slug: disagree-with-architecture
+    track: general
+    seniorities: [senior]
+    q: "Tell me about a time you pushed back on a technical decision."
+    q_vi: "Hãy kể về một lần bạn phản đối một quyết định kỹ thuật."
+    tips: "Cho thấy bạn phản đối bằng dữ liệu và tôn trọng, đưa ra phương án thay thế, và chấp nhận quyết định cuối cùng của nhóm ('disagree and commit')."
+    answer: "Our architect wanted to split a small service into five microservices. I was worried about the operational cost, so I prepared data on our traffic and team size and proposed a modular monolith first. We agreed on clear module boundaries so we could split later if needed. A year later, we split only one module, which saved us a lot of work."
+    answer_vi: "Kiến trúc sư của chúng tôi muốn tách một dịch vụ nhỏ thành năm microservice. Tôi lo về chi phí vận hành, nên chuẩn bị số liệu về lưu lượng và quy mô nhóm, rồi đề xuất làm một modular monolith trước. Chúng tôi thống nhất ranh giới mô-đun rõ ràng để có thể tách sau nếu cần. Một năm sau, chúng tôi chỉ tách một mô-đun, giúp tiết kiệm rất nhiều công sức."
+    phrases: ["I was worried about", "I prepared data", "proposed", "we agreed on"]
+  # ---------------- JavaScript ----------------
+  - slug: let-const-var
+    track: javascript
+    seniorities: [intern, fresher, junior]
+    q: "What is the difference between var, let and const?"
+    q_vi: "var, let và const khác nhau thế nào?"
+    tips: "Nói về phạm vi (function scope và block scope), hoisting, và khả năng gán lại. Kết thúc bằng thói quen bạn dùng: mặc định const, cần gán lại thì let, tránh var."
+    answer: "var is function-scoped and is hoisted with the value undefined, so you can use it before the line where it is declared. let and const are block-scoped, and using them before the declaration throws an error. The difference between let and const is that you cannot reassign a const, although an object declared with const can still be changed inside. In practice, I use const by default and let only when I need to reassign."
+    answer_vi: "var có phạm vi theo hàm và được hoisting với giá trị undefined, nên có thể dùng trước dòng khai báo. let và const có phạm vi theo khối, và dùng chúng trước khi khai báo sẽ báo lỗi. Khác biệt giữa let và const là không thể gán lại const, dù một object khai báo bằng const vẫn có thể bị thay đổi bên trong. Trong thực tế, tôi mặc định dùng const và chỉ dùng let khi cần gán lại."
+    phrases: ["function-scoped", "block-scoped", "reassign", "by default"]
+  - slug: double-vs-triple-equals
+    track: javascript
+    seniorities: [intern, fresher]
+    q: "What is the difference between == and === in JavaScript?"
+    q_vi: "== và === trong JavaScript khác nhau thế nào?"
+    tips: "Giải thích ép kiểu (type coercion) với ==, và === so sánh cả kiểu. Đưa một ví dụ ngắn."
+    answer: "Double equals compares values after type coercion, so the number zero equals an empty string. Triple equals is strict equality: it compares the value and the type, with no conversion. I almost always use triple equals because it avoids surprising bugs."
+    answer_vi: "Dấu bằng kép so sánh giá trị sau khi ép kiểu, nên số không bằng chuỗi rỗng. Dấu bằng ba là so sánh nghiêm ngặt: so sánh cả giá trị và kiểu, không chuyển đổi. Tôi hầu như luôn dùng dấu bằng ba vì nó tránh những lỗi bất ngờ."
+    phrases: ["type coercion", "strict equality", "the value and the type"]
+  - slug: what-is-a-closure
+    track: javascript
+    seniorities: [fresher, junior, senior]
+    q: "What is a closure?"
+    q_vi: "Closure là gì?"
+    tips: "Định nghĩa ngắn gọn, rồi đưa ví dụ thực tế (bộ đếm, hàm tạo hàm, dữ liệu riêng tư). Nhắc một lỗi kinh điển nếu có thể."
+    answer: "A closure is a function that remembers the variables from the scope where it was created, even after that outer function has returned. For example, a makeCounter function can return an inner function that keeps increasing a private count variable. Closures are useful for private state and callbacks, but they can also keep large objects in memory if you are not careful."
+    answer_vi: "Closure là một hàm ghi nhớ các biến từ phạm vi nơi nó được tạo ra, ngay cả sau khi hàm bên ngoài đã kết thúc. Ví dụ, hàm makeCounter có thể trả về một hàm bên trong liên tục tăng một biến đếm riêng. Closure hữu ích cho trạng thái riêng tư và callback, nhưng cũng có thể giữ các object lớn trong bộ nhớ nếu không cẩn thận."
+    phrases: ["remembers the variables", "the scope where it was created", "private state"]
+  - slug: event-loop
+    track: javascript
+    seniorities: [junior, senior]
+    q: "Can you explain the event loop?"
+    q_vi: "Bạn có thể giải thích event loop không?"
+    tips: "Nói về call stack, hàng đợi tác vụ (task/macrotask) và microtask. Nêu thứ tự: chạy hết mã đồng bộ, rồi toàn bộ microtask (Promise), rồi một tác vụ (setTimeout)."
+    answer: "JavaScript runs on a single thread with a call stack. When the stack is empty, the event loop first runs all microtasks, like promise callbacks, and then takes the next task from the task queue, like a setTimeout callback. That's why a resolved promise runs before a setTimeout with zero delay. Long synchronous code blocks the loop, so the page freezes."
+    answer_vi: "JavaScript chạy trên một luồng với một call stack. Khi stack trống, event loop chạy hết các microtask trước, như callback của promise, rồi lấy tác vụ tiếp theo từ hàng đợi tác vụ, như callback của setTimeout. Đó là lý do một promise đã resolve chạy trước setTimeout với độ trễ bằng không. Mã đồng bộ chạy lâu sẽ chặn vòng lặp, khiến trang bị treo."
+    phrases: ["a single thread", "call stack", "microtasks", "task queue"]
+  - slug: promises-async-await
+    track: javascript
+    seniorities: [fresher, junior]
+    q: "What is the difference between promises and async/await?"
+    q_vi: "Promise và async/await khác nhau thế nào?"
+    tips: "async/await là cú pháp dựa trên Promise. Nói về khả năng đọc, xử lý lỗi bằng try/catch, và cách chạy song song bằng Promise.all."
+    answer: "async/await is syntax built on top of promises, so an async function always returns a promise. It makes asynchronous code read like normal step-by-step code, and you handle errors with try and catch instead of a catch callback. One thing to remember is that awaiting calls one by one makes them sequential; if they are independent, I use Promise.all to run them in parallel."
+    answer_vi: "async/await là cú pháp xây dựng trên promise, nên một hàm async luôn trả về một promise. Nó giúp mã bất đồng bộ đọc giống mã tuần tự bình thường, và xử lý lỗi bằng try và catch thay vì callback catch. Cần nhớ là await từng lời gọi một sẽ làm chúng chạy tuần tự; nếu chúng độc lập, tôi dùng Promise.all để chạy song song."
+    phrases: ["built on top of promises", "try and catch", "run them in parallel"]
+  - slug: this-keyword
+    track: javascript
+    seniorities: [junior, senior]
+    q: "How does the this keyword work in JavaScript?"
+    q_vi: "Từ khóa this trong JavaScript hoạt động thế nào?"
+    tips: "this phụ thuộc cách hàm được gọi, không phải nơi khai báo. Nêu 4 trường hợp: gọi như method, gọi độc lập, new, và bind/call/apply; arrow function lấy this từ phạm vi bên ngoài."
+    answer: "The value of this depends on how a function is called, not where it is written. Called as a method, this is the object before the dot. Called with new, it's the new instance. With call, apply or bind, you set it yourself. Arrow functions don't have their own this; they take it from the surrounding scope, which is why they are handy in callbacks."
+    answer_vi: "Giá trị của this phụ thuộc vào cách hàm được gọi, không phải nơi nó được viết. Khi gọi như một method, this là object đứng trước dấu chấm. Khi gọi với new, nó là đối tượng mới được tạo. Với call, apply hoặc bind, bạn tự đặt giá trị. Arrow function không có this riêng; nó lấy this từ phạm vi xung quanh, vì vậy rất tiện trong callback."
+    phrases: ["how a function is called", "arrow functions", "the surrounding scope"]
+  - slug: debounce-throttle
+    track: javascript
+    seniorities: [junior, senior]
+    q: "What is the difference between debounce and throttle?"
+    q_vi: "Debounce và throttle khác nhau thế nào?"
+    tips: "Định nghĩa từng cái và cho một ví dụ sử dụng điển hình: debounce cho ô tìm kiếm, throttle cho sự kiện cuộn trang."
+    answer: "Debounce waits until the events stop for a certain time and then runs the function once, which is great for a search box. Throttle runs the function at most once in each time window while events keep coming, which suits scroll or resize handlers. Both reduce how often expensive work runs."
+    answer_vi: "Debounce đợi cho đến khi các sự kiện dừng lại trong một khoảng thời gian rồi mới chạy hàm một lần, rất hợp cho ô tìm kiếm. Throttle chạy hàm tối đa một lần trong mỗi khoảng thời gian khi sự kiện vẫn liên tục đến, phù hợp với xử lý cuộn hoặc thay đổi kích thước. Cả hai đều giảm tần suất chạy những việc tốn tài nguyên."
+    phrases: ["waits until the events stop", "at most once", "a search box"]
+  # ---------------- React ----------------
+  - slug: props-vs-state
+    track: react
+    seniorities: [intern, fresher, junior]
+    q: "What is the difference between props and state in React?"
+    q_vi: "Props và state trong React khác nhau thế nào?"
+    tips: "Props do component cha truyền xuống và chỉ đọc; state do chính component quản lý và thay đổi được. Nhắc rằng thay đổi state sẽ khiến component render lại."
+    answer: "Props are passed from a parent component and are read-only inside the child. State is data that a component owns and can change, for example with useState. When state changes, React re-renders the component. A simple rule: if a value is controlled by the parent, it's a prop; if the component changes it itself, it's state."
+    answer_vi: "Props được truyền từ component cha và chỉ đọc trong component con. State là dữ liệu mà component sở hữu và có thể thay đổi, ví dụ bằng useState. Khi state thay đổi, React render lại component. Một quy tắc đơn giản: nếu giá trị do cha kiểm soát thì đó là prop; nếu component tự thay đổi nó thì đó là state."
+    phrases: ["passed from a parent", "read-only", "re-renders"]
+  - slug: useeffect-dependencies
+    track: react
+    seniorities: [fresher, junior, senior]
+    q: "How does the dependency array in useEffect work?"
+    q_vi: "Mảng phụ thuộc của useEffect hoạt động thế nào?"
+    tips: "Giải thích 3 trường hợp: không có mảng, mảng rỗng, mảng có giá trị. Nhắc hàm cleanup và lỗi phổ biến: thiếu phụ thuộc gây dữ liệu cũ, hoặc object mới mỗi lần render gây vòng lặp."
+    answer: "Without a dependency array, the effect runs after every render. With an empty array, it runs once after the first render. With values in the array, it runs again whenever one of them changes. The effect can return a cleanup function, for example to cancel a request or remove a listener. A common bug is leaving out a dependency, which gives you stale values."
+    answer_vi: "Không có mảng phụ thuộc, effect chạy sau mỗi lần render. Với mảng rỗng, nó chạy một lần sau lần render đầu tiên. Với các giá trị trong mảng, nó chạy lại mỗi khi một trong số đó thay đổi. Effect có thể trả về một hàm cleanup, ví dụ để hủy request hoặc gỡ listener. Một lỗi phổ biến là bỏ sót một phụ thuộc, dẫn đến giá trị cũ."
+    phrases: ["after every render", "an empty array", "cleanup function", "stale values"]
+  - slug: keys-in-lists
+    track: react
+    seniorities: [intern, fresher, junior]
+    q: "Why does React need keys in lists?"
+    q_vi: "Vì sao React cần key trong danh sách?"
+    tips: "Key giúp React nhận biết phần tử nào thay đổi, thêm hay xóa. Giải thích vì sao dùng index làm key có thể gây lỗi khi sắp xếp hoặc xóa phần tử."
+    answer: "Keys tell React which item is which between renders, so it can update, add or remove only the right elements. A key should be stable and unique, like an ID from the database. Using the array index can cause bugs when the list is reordered, because the state of one item can end up attached to another."
+    answer_vi: "Key cho React biết phần tử nào là phần tử nào giữa các lần render, để nó chỉ cập nhật, thêm hoặc xóa đúng phần tử. Key nên ổn định và duy nhất, như ID từ cơ sở dữ liệu. Dùng index của mảng có thể gây lỗi khi danh sách được sắp xếp lại, vì state của phần tử này có thể bị gắn sang phần tử khác."
+    phrases: ["which item is which", "stable and unique", "reordered"]
+  - slug: virtual-dom
+    track: react
+    seniorities: [intern, fresher, junior]
+    q: "What is the virtual DOM?"
+    q_vi: "Virtual DOM là gì?"
+    tips: "Giải thích đơn giản: bản mô tả giao diện bằng object JavaScript, React so sánh (reconciliation) và chỉ cập nhật phần thay đổi của DOM thật."
+    answer: "The virtual DOM is a lightweight JavaScript description of the UI. When state changes, React builds a new description, compares it with the previous one, and applies only the differences to the real DOM. This process is called reconciliation, and it means we can write the UI as if we re-render everything, while the browser does far less work."
+    answer_vi: "Virtual DOM là một bản mô tả giao diện bằng JavaScript, gọn nhẹ. Khi state thay đổi, React tạo một bản mô tả mới, so sánh với bản trước, và chỉ áp dụng những khác biệt vào DOM thật. Quá trình này gọi là reconciliation, nghĩa là chúng ta có thể viết giao diện như thể render lại mọi thứ, trong khi trình duyệt làm ít việc hơn nhiều."
+    phrases: ["a lightweight JavaScript description", "compares it with the previous one", "reconciliation"]
+  - slug: react-performance
+    track: react
+    seniorities: [junior, senior]
+    q: "How do you improve the performance of a slow React app?"
+    q_vi: "Bạn cải thiện hiệu năng một ứng dụng React chậm như thế nào?"
+    tips: "Bắt đầu bằng đo đạc (React Profiler, DevTools), rồi mới tối ưu: tránh render thừa (memo, useMemo, useCallback), chia nhỏ code (lazy loading), ảo hóa danh sách dài, giảm kích thước bundle."
+    answer: "First, I measure with the React Profiler to find which components re-render too often or take too long. Then I fix the real cause: I might move state closer to where it's used, wrap expensive components in memo, or use useMemo for heavy calculations. For long lists, I use virtualization, and for large pages I split the code with lazy loading. I avoid adding memo everywhere, because it has its own cost."
+    answer_vi: "Trước tiên, tôi đo bằng React Profiler để tìm component nào render lại quá thường xuyên hoặc mất quá nhiều thời gian. Sau đó tôi sửa nguyên nhân thật: có thể chuyển state đến gần nơi dùng nó, bọc component tốn kém bằng memo, hoặc dùng useMemo cho phép tính nặng. Với danh sách dài, tôi dùng kỹ thuật ảo hóa, và với trang lớn, tôi chia nhỏ mã bằng lazy loading. Tôi tránh thêm memo ở khắp nơi, vì nó cũng có chi phí riêng."
+    phrases: ["I measure", "React Profiler", "the real cause", "lazy loading"]
+  - slug: state-management
+    track: react
+    seniorities: [junior, senior]
+    q: "When would you use a global state library like Redux?"
+    q_vi: "Khi nào bạn dùng một thư viện quản lý state toàn cục như Redux?"
+    tips: "Phân biệt state máy chủ (dùng React Query/SWR) và state giao diện. Nói rằng bạn bắt đầu đơn giản (state cục bộ, Context) và chỉ thêm thư viện khi nhiều phần xa nhau cùng cần chia sẻ và cập nhật state phức tạp."
+    answer: "I start simple: local state, and lifting state up when two components need it. Data from the server usually belongs in a tool like React Query, which handles caching and refetching. I'd add Redux or a similar library only when many distant parts of the app share complex state that changes often, and when the team benefits from its strict structure and dev tools."
+    answer_vi: "Tôi bắt đầu đơn giản: state cục bộ, và đưa state lên component cha khi hai component cùng cần. Dữ liệu từ máy chủ thường nên đặt trong một công cụ như React Query, vốn xử lý bộ nhớ đệm và tải lại. Tôi chỉ thêm Redux hoặc thư viện tương tự khi nhiều phần xa nhau của ứng dụng cùng chia sẻ state phức tạp và thay đổi thường xuyên, và khi nhóm được lợi từ cấu trúc chặt chẽ và công cụ debug của nó."
+    phrases: ["I start simple", "lifting state up", "data from the server"]
+  # ---------------- Vue ----------------
+  - slug: vue-computed-vs-watch
+    track: vue
+    seniorities: [fresher, junior]
+    q: "What is the difference between computed properties and watchers in Vue?"
+    q_vi: "Computed property và watcher trong Vue khác nhau thế nào?"
+    tips: "computed dùng để tính ra giá trị mới từ dữ liệu khác và được cache; watch dùng để chạy tác dụng phụ (gọi API, ghi log) khi dữ liệu thay đổi."
+    answer: "A computed property derives a new value from other reactive data, and Vue caches it until one of its dependencies changes, so it's perfect for things like a filtered list. A watcher runs a side effect when a value changes, for example calling an API when the search text changes. As a rule, if I need a value, I use computed; if I need to do something, I use watch."
+    answer_vi: "Computed property tính ra một giá trị mới từ dữ liệu reactive khác, và Vue lưu cache nó cho đến khi một phụ thuộc thay đổi, nên rất phù hợp cho những thứ như danh sách đã lọc. Watcher chạy một tác dụng phụ khi một giá trị thay đổi, ví dụ gọi API khi nội dung tìm kiếm thay đổi. Theo quy tắc, nếu tôi cần một giá trị, tôi dùng computed; nếu cần làm một việc gì đó, tôi dùng watch."
+    phrases: ["derives a new value", "caches it", "runs a side effect"]
+  - slug: vue-v-if-v-show
+    track: vue
+    seniorities: [intern, fresher, junior]
+    q: "What is the difference between v-if and v-show?"
+    q_vi: "v-if và v-show khác nhau thế nào?"
+    tips: "v-if thêm/xóa phần tử khỏi DOM; v-show chỉ ẩn bằng CSS display. Chọn theo tần suất bật/tắt."
+    answer: "v-if really adds or removes the element from the DOM, so the component is created and destroyed. v-show always renders the element and only toggles the CSS display property. I use v-show for things that toggle often, like a dropdown, and v-if when the condition rarely changes or the content is expensive to render."
+    answer_vi: "v-if thực sự thêm hoặc xóa phần tử khỏi DOM, nên component được tạo và hủy. v-show luôn render phần tử và chỉ bật tắt thuộc tính CSS display. Tôi dùng v-show cho những thứ bật tắt thường xuyên, như dropdown, và dùng v-if khi điều kiện hiếm khi thay đổi hoặc nội dung tốn kém để render."
+    phrases: ["adds or removes the element", "toggles the CSS display", "toggle often"]
+  - slug: vue-composition-api
+    track: vue
+    seniorities: [junior, senior]
+    q: "Why would you use the Composition API instead of the Options API?"
+    q_vi: "Vì sao bạn dùng Composition API thay vì Options API?"
+    tips: "Composition API gom code theo tính năng thay vì theo loại tùy chọn, dễ tái sử dụng logic bằng composable, hỗ trợ TypeScript tốt hơn. Nhắc Options API vẫn ổn cho component nhỏ."
+    answer: "The Composition API lets me group code by feature instead of by option type, so all the logic for one feature sits together. It also makes it easy to reuse logic through composables, like a useFetch function, and it works better with TypeScript. For very small components, the Options API is still perfectly fine."
+    answer_vi: "Composition API cho phép tôi gom code theo tính năng thay vì theo loại tùy chọn, nên toàn bộ logic của một tính năng nằm cùng một chỗ. Nó cũng giúp dễ tái sử dụng logic thông qua composable, như hàm useFetch, và hoạt động tốt hơn với TypeScript. Với component rất nhỏ, Options API vẫn hoàn toàn ổn."
+    phrases: ["group code by feature", "reuse logic", "composables"]
+  - slug: vue-reactivity
+    track: vue
+    seniorities: [junior, senior]
+    q: "How does reactivity work in Vue 3?"
+    q_vi: "Cơ chế reactive trong Vue 3 hoạt động thế nào?"
+    tips: "Vue 3 dùng Proxy để theo dõi việc đọc (track) và ghi (trigger). Nói về ref và reactive, và lỗi mất tính reactive khi destructure."
+    answer: "Vue 3 wraps reactive objects in a JavaScript Proxy. When a component reads a property during rendering, Vue tracks that dependency, and when the property is set, Vue triggers an update for everything that depends on it. I use ref for single values and reactive for objects, and I remember that destructuring a reactive object loses reactivity unless I use toRefs."
+    answer_vi: "Vue 3 bọc các object reactive trong một Proxy của JavaScript. Khi component đọc một thuộc tính lúc render, Vue ghi nhận phụ thuộc đó, và khi thuộc tính được gán, Vue kích hoạt cập nhật cho mọi thứ phụ thuộc vào nó. Tôi dùng ref cho giá trị đơn và reactive cho object, và nhớ rằng destructure một object reactive sẽ làm mất tính reactive trừ khi dùng toRefs."
+    phrases: ["a JavaScript Proxy", "tracks that dependency", "triggers an update"]
+  # ---------------- Web basics ----------------
+  - slug: semantic-html
+    track: web
+    seniorities: [intern, fresher]
+    q: "What is semantic HTML and why does it matter?"
+    q_vi: "Semantic HTML là gì và vì sao nó quan trọng?"
+    tips: "Dùng thẻ đúng ý nghĩa (header, nav, main, button...). Lợi ích: khả năng tiếp cận cho trình đọc màn hình, SEO, và code dễ đọc."
+    answer: "Semantic HTML means using elements that describe their meaning, like header, nav, main and button, instead of divs for everything. It matters for accessibility, because screen readers use these elements to help people navigate. It also helps search engines and makes the code easier to read."
+    answer_vi: "Semantic HTML nghĩa là dùng các thẻ mô tả đúng ý nghĩa của chúng, như header, nav, main và button, thay vì dùng div cho mọi thứ. Nó quan trọng cho khả năng tiếp cận, vì trình đọc màn hình dùng các thẻ này để giúp người dùng điều hướng. Nó cũng giúp công cụ tìm kiếm và làm code dễ đọc hơn."
+    phrases: ["describe their meaning", "accessibility", "screen readers"]
+  - slug: flexbox-vs-grid
+    track: web
+    seniorities: [intern, fresher, junior]
+    q: "When do you use Flexbox and when do you use CSS Grid?"
+    q_vi: "Khi nào dùng Flexbox, khi nào dùng CSS Grid?"
+    tips: "Flexbox cho bố cục một chiều (hàng hoặc cột), Grid cho bố cục hai chiều. Nêu ví dụ: thanh menu dùng Flexbox, bố cục trang dùng Grid."
+    answer: "Flexbox is for one-dimensional layouts, a row or a column, like a navigation bar or the items inside a card. Grid is for two-dimensional layouts, where you control rows and columns together, like the overall page layout or a gallery. I often use both: Grid for the page and Flexbox inside each part."
+    answer_vi: "Flexbox dùng cho bố cục một chiều, một hàng hoặc một cột, như thanh điều hướng hay các phần tử bên trong một thẻ. Grid dùng cho bố cục hai chiều, khi bạn kiểm soát cả hàng và cột cùng lúc, như bố cục tổng thể của trang hoặc thư viện ảnh. Tôi thường dùng cả hai: Grid cho trang và Flexbox bên trong từng phần."
+    phrases: ["one-dimensional", "two-dimensional", "rows and columns"]
+  - slug: what-happens-url
+    track: web
+    seniorities: [fresher, junior, senior]
+    q: "What happens when you type a URL into the browser and press Enter?"
+    q_vi: "Điều gì xảy ra khi bạn gõ một URL vào trình duyệt và nhấn Enter?"
+    tips: "Đi theo thứ tự: DNS, kết nối TCP và TLS, gửi HTTP request, máy chủ xử lý và trả response, trình duyệt phân tích HTML, tải CSS/JS và render. Senior có thể nói thêm về cache và CDN."
+    answer: "First, the browser looks up the domain name with DNS to get an IP address. Then it opens a TCP connection and, for HTTPS, does a TLS handshake. It sends an HTTP request, and the server, maybe behind a load balancer, returns a response. Finally, the browser parses the HTML, downloads the CSS and JavaScript it needs, builds the page and paints it on the screen."
+    answer_vi: "Đầu tiên, trình duyệt tra cứu tên miền bằng DNS để lấy địa chỉ IP. Sau đó nó mở một kết nối TCP và, với HTTPS, thực hiện bắt tay TLS. Nó gửi một HTTP request, và máy chủ, có thể đứng sau một bộ cân bằng tải, trả về response. Cuối cùng, trình duyệt phân tích HTML, tải CSS và JavaScript cần thiết, dựng trang và vẽ nó lên màn hình."
+    phrases: ["looks up the domain name", "TLS handshake", "an HTTP request", "parses the HTML"]
+  - slug: web-accessibility
+    track: web
+    seniorities: [fresher, junior, senior]
+    q: "How do you make a web page accessible?"
+    q_vi: "Bạn làm cho trang web dễ tiếp cận (accessible) như thế nào?"
+    tips: "Nêu các việc cụ thể: HTML có ngữ nghĩa, nhãn cho form, alt cho ảnh, dùng được bằng bàn phím, độ tương phản màu, và kiểm tra bằng công cụ hoặc trình đọc màn hình."
+    answer: "I start with semantic HTML and real buttons and links, so everything works with a keyboard. Every form field has a label, images have alt text, and colors have enough contrast. I also check focus states and test with tools like Lighthouse, and sometimes with a screen reader, because automatic tools only catch part of the problems."
+    answer_vi: "Tôi bắt đầu với HTML có ngữ nghĩa và dùng nút, liên kết thật, để mọi thứ hoạt động bằng bàn phím. Mọi ô nhập liệu đều có nhãn, ảnh có văn bản alt, và màu sắc có đủ độ tương phản. Tôi cũng kiểm tra trạng thái focus và thử bằng công cụ như Lighthouse, đôi khi bằng trình đọc màn hình, vì công cụ tự động chỉ bắt được một phần vấn đề."
+    phrases: ["works with a keyboard", "has a label", "alt text", "enough contrast"]
+  # ---------------- Database ----------------
+  - slug: what-is-an-index
+    track: database
+    seniorities: [intern, fresher, junior]
+    q: "What is a database index and when should you add one?"
+    q_vi: "Index trong cơ sở dữ liệu là gì và khi nào nên thêm?"
+    tips: "Index giống mục lục sách: giúp tìm nhanh hơn nhưng làm ghi chậm hơn và tốn dung lượng. Thêm cho cột hay dùng trong WHERE, JOIN, ORDER BY; kiểm tra bằng EXPLAIN."
+    answer: "An index is a separate data structure, usually a B-tree, that lets the database find rows without scanning the whole table, like the index at the back of a book. I add indexes on columns used often in WHERE, JOIN and ORDER BY, such as foreign keys. The trade-off is that writes become a bit slower and the index uses disk space, so I check the query plan with EXPLAIN instead of indexing everything."
+    answer_vi: "Index là một cấu trúc dữ liệu riêng, thường là B-tree, giúp cơ sở dữ liệu tìm dòng mà không cần quét toàn bộ bảng, giống mục lục ở cuối sách. Tôi thêm index cho các cột thường dùng trong WHERE, JOIN và ORDER BY, như khóa ngoại. Đánh đổi là việc ghi sẽ chậm hơn một chút và index tốn dung lượng đĩa, nên tôi kiểm tra kế hoạch truy vấn bằng EXPLAIN thay vì đánh index mọi thứ."
+    phrases: ["without scanning the whole table", "foreign keys", "the trade-off is", "EXPLAIN"]
+  - slug: sql-joins
+    track: database
+    seniorities: [intern, fresher, junior]
+    q: "Explain the different types of SQL JOIN."
+    q_vi: "Giải thích các loại JOIN trong SQL."
+    tips: "Nêu INNER, LEFT, RIGHT, FULL OUTER kèm ví dụ users và orders. Nói khi nào dùng LEFT JOIN (lấy cả người dùng chưa có đơn hàng)."
+    answer: "An INNER JOIN returns only rows that match in both tables, for example users who have orders. A LEFT JOIN returns all rows from the left table and the matching rows from the right, with nulls when there is no match, so you also get users with no orders. A RIGHT JOIN is the mirror of that, and a FULL OUTER JOIN returns all rows from both sides."
+    answer_vi: "INNER JOIN chỉ trả về những dòng khớp ở cả hai bảng, ví dụ những người dùng có đơn hàng. LEFT JOIN trả về mọi dòng của bảng bên trái và các dòng khớp ở bảng bên phải, với giá trị null khi không khớp, nên bạn có cả những người dùng chưa có đơn hàng. RIGHT JOIN là ngược lại, và FULL OUTER JOIN trả về mọi dòng của cả hai bên."
+    phrases: ["INNER JOIN", "LEFT JOIN", "match in both tables", "all rows"]
+  - slug: transactions-acid
+    track: database
+    seniorities: [fresher, junior, senior]
+    q: "What is a transaction, and what does ACID mean?"
+    q_vi: "Transaction là gì và ACID nghĩa là gì?"
+    tips: "Transaction là nhóm thao tác thành công hoặc thất bại cùng nhau. Giải thích ngắn 4 chữ cái và cho ví dụ chuyển tiền."
+    answer: "A transaction is a group of operations that either all succeed or all fail together. A classic example is a money transfer: we must take money from one account and add it to another, never just one of the two. ACID stands for atomicity, consistency, isolation and durability: all or nothing, the data stays valid, concurrent transactions don't see each other's partial work, and committed data survives a crash."
+    answer_vi: "Transaction là một nhóm thao tác hoặc cùng thành công, hoặc cùng thất bại. Ví dụ kinh điển là chuyển tiền: phải trừ tiền ở tài khoản này và cộng vào tài khoản kia, không bao giờ chỉ làm một trong hai. ACID là viết tắt của atomicity, consistency, isolation và durability: tất cả hoặc không gì cả, dữ liệu luôn hợp lệ, các transaction đồng thời không thấy phần việc dang dở của nhau, và dữ liệu đã commit vẫn còn sau sự cố."
+    phrases: ["all succeed or all fail", "a money transfer", "atomicity, consistency, isolation and durability"]
+  - slug: normalization
+    track: database
+    seniorities: [fresher, junior, senior]
+    q: "What is database normalization? When would you denormalize?"
+    q_vi: "Chuẩn hóa cơ sở dữ liệu là gì? Khi nào bạn phi chuẩn hóa?"
+    tips: "Chuẩn hóa: tách dữ liệu để tránh lặp và bất nhất. Phi chuẩn hóa: chấp nhận lặp dữ liệu để đọc nhanh hơn, thường cho báo cáo hoặc màn hình đọc nhiều, kèm cơ chế giữ đồng bộ."
+    answer: "Normalization means organizing tables so each fact is stored in one place, which avoids duplicate and inconsistent data. For example, a customer's address lives in the customers table, not in every order. I denormalize when reads are much more frequent than writes and joins become too slow, like storing an order count on the user for a dashboard, but then I need a reliable way to keep the copy in sync."
+    answer_vi: "Chuẩn hóa là tổ chức các bảng sao cho mỗi thông tin chỉ được lưu ở một nơi, tránh dữ liệu trùng lặp và không nhất quán. Ví dụ, địa chỉ khách hàng nằm trong bảng customers, không nằm trong mọi đơn hàng. Tôi phi chuẩn hóa khi việc đọc nhiều hơn hẳn việc ghi và các phép join trở nên quá chậm, như lưu số đơn hàng ngay trên user cho một dashboard, nhưng khi đó tôi cần một cách đáng tin cậy để giữ bản sao đồng bộ."
+    phrases: ["stored in one place", "duplicate and inconsistent data", "keep the copy in sync"]
+  - slug: sql-vs-nosql
+    track: database
+    seniorities: [junior, senior]
+    q: "How do you choose between SQL and NoSQL databases?"
+    q_vi: "Bạn chọn giữa cơ sở dữ liệu SQL và NoSQL như thế nào?"
+    tips: "Không có câu trả lời tuyệt đối. So sánh theo cấu trúc dữ liệu, quan hệ, nhu cầu transaction, cách truy vấn và cách mở rộng. Nói rằng SQL là lựa chọn mặc định hợp lý cho phần lớn ứng dụng."
+    answer: "It depends on the data and how we query it. If the data is relational and we need transactions and flexible queries, like orders and payments, I choose a SQL database such as PostgreSQL. NoSQL stores fit cases like very high write volumes, simple key-based access or flexible documents, for example session data or event logs. For most business apps, I'd start with SQL and add a specialised store only when there is a clear need."
+    answer_vi: "Điều đó phụ thuộc vào dữ liệu và cách chúng ta truy vấn. Nếu dữ liệu có quan hệ và cần transaction cùng truy vấn linh hoạt, như đơn hàng và thanh toán, tôi chọn cơ sở dữ liệu SQL như PostgreSQL. NoSQL phù hợp với các trường hợp như lượng ghi rất lớn, truy cập đơn giản theo khóa hoặc tài liệu có cấu trúc linh hoạt, ví dụ dữ liệu phiên hoặc nhật ký sự kiện. Với hầu hết ứng dụng doanh nghiệp, tôi sẽ bắt đầu với SQL và chỉ thêm kho dữ liệu chuyên biệt khi có nhu cầu rõ ràng."
+    phrases: ["it depends on", "we need transactions", "a clear need"]
+  - slug: slow-query
+    track: database
+    seniorities: [junior, senior]
+    q: "A page is slow because of the database. How do you investigate?"
+    q_vi: "Một trang chậm vì cơ sở dữ liệu. Bạn điều tra thế nào?"
+    tips: "Trình bày theo bước: đo và tìm truy vấn chậm (log, APM), xem kế hoạch truy vấn (EXPLAIN ANALYZE), tìm N+1, thiếu index, lấy quá nhiều dữ liệu; sửa rồi đo lại."
+    answer: "First, I find the slow queries using the logs or an APM tool, rather than guessing. Then I run EXPLAIN ANALYZE to see whether the query does a full table scan or a bad join. Common causes are a missing index, an N+1 query pattern or loading far more rows and columns than the page needs. After the fix, I measure again to confirm the improvement."
+    answer_vi: "Trước tiên, tôi tìm các truy vấn chậm bằng log hoặc công cụ APM, thay vì đoán. Sau đó tôi chạy EXPLAIN ANALYZE để xem truy vấn có quét toàn bộ bảng hay join không hiệu quả không. Nguyên nhân thường gặp là thiếu index, lỗi truy vấn N+1 hoặc tải nhiều dòng và cột hơn hẳn mức trang cần. Sau khi sửa, tôi đo lại để xác nhận đã cải thiện."
+    phrases: ["rather than guessing", "EXPLAIN ANALYZE", "an N+1 query", "I measure again"]
+  # ---------------- Ruby / Rails ----------------
+  - slug: blocks-procs-lambdas
+    track: ruby
+    seniorities: [fresher, junior, senior]
+    q: "What is the difference between a block, a proc and a lambda in Ruby?"
+    q_vi: "Block, proc và lambda trong Ruby khác nhau thế nào?"
+    tips: "Block không phải object, truyền kèm lời gọi method; proc và lambda là object. Hai khác biệt chính giữa lambda và proc: kiểm tra số đối số và hành vi của return."
+    answer: "A block is a chunk of code passed to a method, and it isn't an object by itself. A proc and a lambda are both objects that wrap a block so you can store it and call it later. The two key differences are that a lambda checks the number of arguments, while a proc doesn't, and that return inside a lambda returns from the lambda, while return inside a proc returns from the method where the proc was defined."
+    answer_vi: "Block là một đoạn mã được truyền vào một method, và bản thân nó không phải là object. Proc và lambda đều là object bọc một block để có thể lưu lại và gọi sau. Hai khác biệt chính là lambda kiểm tra số lượng đối số còn proc thì không, và lệnh return trong lambda chỉ thoát khỏi lambda, còn return trong proc thoát khỏi method nơi proc được định nghĩa."
+    phrases: ["isn't an object", "checks the number of arguments", "return inside a lambda"]
+  - slug: n-plus-one-rails
+    track: ruby
+    seniorities: [fresher, junior, senior]
+    q: "What is an N+1 query problem in Rails, and how do you fix it?"
+    q_vi: "Lỗi truy vấn N+1 trong Rails là gì và sửa thế nào?"
+    tips: "Giải thích bằng ví dụ: 1 truy vấn lấy danh sách + N truy vấn lấy dữ liệu liên kết. Sửa bằng includes/preload/eager_load; phát hiện bằng log, gem Bullet hoặc test đếm số truy vấn."
+    answer: "An N+1 problem happens when you load a list with one query and then run one more query for each item, for example loading fifty posts and then each post's author separately. In Rails, I fix it with eager loading, usually includes, so the authors come in one extra query. I catch these early by watching the logs, using the Bullet gem, or writing tests that check the number of queries."
+    answer_vi: "Lỗi N+1 xảy ra khi bạn tải một danh sách bằng một truy vấn rồi chạy thêm một truy vấn cho mỗi phần tử, ví dụ tải năm mươi bài viết rồi tải tác giả của từng bài riêng lẻ. Trong Rails, tôi sửa bằng eager loading, thường là includes, để các tác giả được tải trong một truy vấn bổ sung. Tôi phát hiện sớm bằng cách theo dõi log, dùng gem Bullet, hoặc viết test kiểm tra số lượng truy vấn."
+    phrases: ["one more query for each item", "eager loading", "includes", "the number of queries"]
+  - slug: rails-mvc
+    track: ruby
+    seniorities: [intern, fresher]
+    q: "How does MVC work in Ruby on Rails?"
+    q_vi: "Mô hình MVC hoạt động thế nào trong Ruby on Rails?"
+    tips: "Mô tả đường đi của một request: router → controller → model → view (hoặc JSON). Nói vai trò của từng phần và nguyên tắc controller mỏng."
+    answer: "When a request comes in, the router sends it to a controller action. The controller asks the model for data; models talk to the database through Active Record and hold the business rules. Then the controller renders a view, or JSON for an API. I try to keep controllers thin and put business logic in models or service objects."
+    answer_vi: "Khi một request đến, router chuyển nó tới một action của controller. Controller lấy dữ liệu từ model; model làm việc với cơ sở dữ liệu thông qua Active Record và chứa các quy tắc nghiệp vụ. Sau đó controller render một view, hoặc JSON với API. Tôi cố gắng giữ controller mỏng và đặt logic nghiệp vụ trong model hoặc service object."
+    phrases: ["the router sends it", "Active Record", "keep controllers thin", "service objects"]
+  - slug: rails-callbacks
+    track: ruby
+    seniorities: [junior, senior]
+    q: "What are the pros and cons of Active Record callbacks?"
+    q_vi: "Ưu và nhược điểm của callback trong Active Record là gì?"
+    tips: "Ưu: tiện cho việc nhỏ gắn với dữ liệu (chuẩn hóa, giá trị mặc định). Nhược: ẩn tác dụng phụ, khó test, chạy cả khi không mong muốn. Nêu lựa chọn thay thế: service object."
+    answer: "Callbacks are convenient for small things tied to the data, like normalizing an email before saving. The problem is that they hide side effects: sending an email or calling an API in after_save runs every time the record is saved, even in tests and scripts. For anything with external effects, I prefer a service object that the controller calls explicitly, which makes the flow easier to follow and test."
+    answer_vi: "Callback tiện cho những việc nhỏ gắn với dữ liệu, như chuẩn hóa email trước khi lưu. Vấn đề là chúng che giấu tác dụng phụ: gửi email hoặc gọi API trong after_save sẽ chạy mỗi khi bản ghi được lưu, kể cả trong test và script. Với những việc có tác động bên ngoài, tôi thích dùng service object mà controller gọi một cách tường minh, giúp luồng xử lý dễ theo dõi và dễ test hơn."
+    phrases: ["hide side effects", "after_save", "a service object", "easier to follow and test"]
+  - slug: background-jobs
+    track: ruby
+    seniorities: [junior, senior]
+    q: "When do you use background jobs, and what can go wrong?"
+    q_vi: "Khi nào bạn dùng background job, và có thể gặp vấn đề gì?"
+    tips: "Dùng cho việc chậm hoặc không cần làm ngay (gửi email, xử lý file, gọi API bên ngoài). Rủi ro: job chạy lại nhiều lần (cần idempotent), lỗi giữa chừng, hàng đợi tắc. Nhắc retry và giám sát."
+    answer: "I move work to a background job when it's slow or doesn't need to finish before we answer the user, like sending emails or processing uploads. The main risks are that jobs can run more than once, so they must be idempotent, and that a failing external service can fill the queue. I set sensible retries with backoff, pass IDs instead of whole objects, and monitor the queue size."
+    answer_vi: "Tôi chuyển công việc sang background job khi nó chậm hoặc không cần xong trước khi trả lời người dùng, như gửi email hoặc xử lý file tải lên. Rủi ro chính là job có thể chạy nhiều hơn một lần, nên phải có tính lũy đẳng, và một dịch vụ bên ngoài bị lỗi có thể làm đầy hàng đợi. Tôi cài đặt số lần thử lại hợp lý có giãn cách, truyền ID thay vì cả object, và theo dõi kích thước hàng đợi."
+    phrases: ["doesn't need to finish", "must be idempotent", "retries with backoff", "monitor the queue"]
+  - slug: ruby-modules-mixins
+    track: ruby
+    seniorities: [fresher, junior]
+    q: "What is a module in Ruby, and how is it different from a class?"
+    q_vi: "Module trong Ruby là gì và khác class thế nào?"
+    tips: "Module không tạo instance và không kế thừa; dùng làm namespace hoặc mixin (include/extend). Ruby chỉ có đơn kế thừa nên mixin dùng để chia sẻ hành vi."
+    answer: "A module is a collection of methods and constants, but you can't create instances of it, and it can't inherit from anything. We use modules in two ways: as a namespace to group classes, and as a mixin to share behavior. Since Ruby has single inheritance, including a module is how a class gets shared methods, for example the Comparable module."
+    answer_vi: "Module là một tập hợp các method và hằng số, nhưng không thể tạo instance từ nó và nó không thể kế thừa từ thứ gì. Chúng ta dùng module theo hai cách: làm namespace để nhóm các class, và làm mixin để chia sẻ hành vi. Vì Ruby chỉ có đơn kế thừa, việc include một module là cách một class nhận các method dùng chung, ví dụ module Comparable."
+    phrases: ["can't create instances", "a namespace", "a mixin", "single inheritance"]
+  # ---------------- API ----------------
+  - slug: rest-api-design
+    track: api
+    seniorities: [fresher, junior, senior]
+    q: "What makes a good REST API?"
+    q_vi: "Thế nào là một REST API tốt?"
+    tips: "Nêu: tài nguyên dạng danh từ, dùng đúng phương thức HTTP và mã trạng thái, định dạng lỗi nhất quán, phân trang, phiên bản hóa, tài liệu rõ ràng."
+    answer: "A good REST API uses nouns for resources, like slash orders, and HTTP methods for actions: GET to read, POST to create, PATCH to update and DELETE to remove. It returns the right status codes and a consistent error format. It also paginates large lists, is versioned so changes don't break clients, and has clear documentation."
+    answer_vi: "Một REST API tốt dùng danh từ cho tài nguyên, như /orders, và dùng phương thức HTTP cho hành động: GET để đọc, POST để tạo, PATCH để cập nhật và DELETE để xóa. Nó trả về đúng mã trạng thái và định dạng lỗi nhất quán. Nó cũng phân trang danh sách lớn, có phiên bản để thay đổi không làm hỏng client, và có tài liệu rõ ràng."
+    phrases: ["nouns for resources", "status codes", "a consistent error format", "versioned"]
+  - slug: authentication-vs-authorization
+    track: api
+    seniorities: [intern, fresher, junior]
+    q: "What is the difference between authentication and authorization?"
+    q_vi: "Authentication và authorization khác nhau thế nào?"
+    tips: "Authentication: xác minh bạn là ai. Authorization: bạn được làm gì. Cho ví dụ và mã lỗi tương ứng 401 và 403."
+    answer: "Authentication checks who you are, for example with a password or a token. Authorization checks what you are allowed to do, like whether a normal user can open the admin page. In an API, a failed authentication usually returns 401 Unauthorized, and a failed authorization returns 403 Forbidden."
+    answer_vi: "Authentication kiểm tra bạn là ai, ví dụ bằng mật khẩu hoặc token. Authorization kiểm tra bạn được phép làm gì, như việc một người dùng thường có được mở trang quản trị hay không. Trong API, xác thực thất bại thường trả về 401 Unauthorized, còn phân quyền thất bại trả về 403 Forbidden."
+    phrases: ["who you are", "what you are allowed to do", "401", "403"]
+  - slug: idempotency
+    track: api
+    seniorities: [junior, senior]
+    q: "What does idempotent mean, and why does it matter for APIs?"
+    q_vi: "Idempotent nghĩa là gì và vì sao quan trọng với API?"
+    tips: "Gọi nhiều lần cho cùng kết quả như gọi một lần. Quan trọng vì mạng có thể lỗi và client thử lại. Nêu cách làm: idempotency key cho POST thanh toán."
+    answer: "An operation is idempotent if doing it many times has the same effect as doing it once. GET, PUT and DELETE should be idempotent, but POST usually isn't. It matters because networks fail and clients retry: without protection, a retried payment request could charge the customer twice. A common solution is an idempotency key that the client sends, so the server can detect and ignore duplicates."
+    answer_vi: "Một thao tác có tính lũy đẳng nếu thực hiện nhiều lần cho cùng kết quả như thực hiện một lần. GET, PUT và DELETE nên có tính lũy đẳng, nhưng POST thường thì không. Điều này quan trọng vì mạng có thể lỗi và client sẽ thử lại: nếu không có biện pháp bảo vệ, một yêu cầu thanh toán bị gửi lại có thể trừ tiền khách hai lần. Giải pháp phổ biến là idempotency key do client gửi lên, để máy chủ phát hiện và bỏ qua yêu cầu trùng."
+    phrases: ["the same effect as doing it once", "clients retry", "an idempotency key"]
+  - slug: caching-strategy
+    track: api
+    seniorities: [junior, senior]
+    q: "How would you use caching to speed up an API?"
+    q_vi: "Bạn dùng bộ nhớ đệm để tăng tốc API như thế nào?"
+    tips: "Nêu các tầng cache (HTTP/CDN, ứng dụng như Redis, truy vấn), cách làm mất hiệu lực cache, và rủi ro dữ liệu cũ. Nhấn mạnh 'cache invalidation' là phần khó."
+    answer: "I first look for data that is read often and changes rarely, like product details. I can cache whole responses at the HTTP or CDN level, or cache computed data in a store like Redis with a clear expiry time. The hard part is invalidation: when the data changes, I delete or update the cache key so users don't see stale data. I also measure the hit rate to make sure the cache really helps."
+    answer_vi: "Trước tiên tôi tìm dữ liệu được đọc thường xuyên và ít thay đổi, như thông tin sản phẩm. Tôi có thể cache toàn bộ response ở tầng HTTP hoặc CDN, hoặc cache dữ liệu đã tính toán trong một kho như Redis với thời gian hết hạn rõ ràng. Phần khó là làm mất hiệu lực: khi dữ liệu thay đổi, tôi xóa hoặc cập nhật khóa cache để người dùng không thấy dữ liệu cũ. Tôi cũng đo tỷ lệ cache hit để chắc rằng cache thực sự có ích."
+    phrases: ["read often and changes rarely", "the hard part is invalidation", "stale data", "the hit rate"]
+  # ---------------- OOP ----------------
+  - slug: four-pillars-oop
+    track: oop
+    seniorities: [intern, fresher, junior]
+    q: "What are the four principles of object-oriented programming?"
+    q_vi: "Bốn nguyên lý của lập trình hướng đối tượng là gì?"
+    tips: "Nêu đủ bốn: đóng gói, trừu tượng, kế thừa, đa hình, mỗi cái một câu và một ví dụ ngắn. Nhà tuyển dụng thích ví dụ hơn định nghĩa thuộc lòng."
+    answer: "The four principles are encapsulation, abstraction, inheritance and polymorphism. Encapsulation hides an object's data behind methods, so a BankAccount controls its own balance. Abstraction shows only what callers need, like a send method on a notifier. Inheritance lets a class reuse another class's behavior, and polymorphism lets different objects respond to the same method in their own way, for example email and SMS notifiers both having send."
+    answer_vi: "Bốn nguyên lý là đóng gói, trừu tượng, kế thừa và đa hình. Đóng gói ẩn dữ liệu của đối tượng sau các method, nên một BankAccount tự kiểm soát số dư của nó. Trừu tượng chỉ để lộ những gì nơi gọi cần, như method send của một notifier. Kế thừa cho phép một class tái sử dụng hành vi của class khác, còn đa hình cho phép các đối tượng khác nhau phản hồi cùng một method theo cách riêng, ví dụ notifier email và SMS đều có send."
+    phrases: ["encapsulation, abstraction, inheritance and polymorphism", "hides an object's data", "in their own way"]
+  - slug: composition-vs-inheritance
+    track: oop
+    seniorities: [junior, senior]
+    q: "Why do people say 'prefer composition over inheritance'?"
+    q_vi: "Vì sao người ta nói 'ưu tiên composition hơn inheritance'?"
+    tips: "Kế thừa tạo ràng buộc chặt (quan hệ 'là một'), dễ thành cây phân cấp sâu, khó thay đổi. Composition (quan hệ 'có một') linh hoạt, dễ thay thế, dễ test. Kế thừa vẫn hợp khi quan hệ 'là một' thật sự rõ ràng."
+    answer: "Inheritance creates a tight 'is-a' relationship: a change in the parent class can break every child, and deep hierarchies become hard to understand. With composition, an object has other objects and delegates work to them, so you can swap one part, for example a different payment gateway, without touching the rest. I still use inheritance when the 'is-a' relationship is real and stable, but composition is my default."
+    answer_vi: "Kế thừa tạo ra quan hệ 'là một' rất chặt: một thay đổi ở class cha có thể làm hỏng mọi class con, và cây phân cấp sâu trở nên khó hiểu. Với composition, một đối tượng chứa các đối tượng khác và giao việc cho chúng, nên bạn có thể thay một phần, ví dụ một cổng thanh toán khác, mà không động đến phần còn lại. Tôi vẫn dùng kế thừa khi quan hệ 'là một' là thật và ổn định, nhưng composition là lựa chọn mặc định của tôi."
+    phrases: ["a tight 'is-a' relationship", "delegates work", "swap one part", "my default"]
+  - slug: solid-principles
+    track: oop
+    seniorities: [junior, senior]
+    q: "Can you explain the SOLID principles?"
+    q_vi: "Bạn có thể giải thích các nguyên lý SOLID không?"
+    tips: "Nêu đủ 5 chữ cái, mỗi cái một câu. Chọn một nguyên lý bạn áp dụng thường xuyên nhất và kể ví dụ thật, vì nhà tuyển dụng muốn thấy bạn hiểu chứ không chỉ thuộc."
+    answer: "SOLID is five design principles. Single responsibility: a class should have one reason to change. Open-closed: you can extend behavior without modifying existing code. Liskov substitution: a subclass should work anywhere its parent works. Interface segregation: small, focused interfaces are better than one big one. Dependency inversion: depend on abstractions, not concrete classes. The one I use most is single responsibility, for example splitting a huge order class into pricing, payment and notification objects."
+    answer_vi: "SOLID là năm nguyên lý thiết kế. Đơn trách nhiệm: một class chỉ nên có một lý do để thay đổi. Đóng mở: có thể mở rộng hành vi mà không sửa mã hiện có. Thay thế Liskov: một class con phải hoạt động được ở mọi nơi class cha hoạt động. Phân tách interface: nhiều interface nhỏ, tập trung tốt hơn một interface lớn. Đảo ngược phụ thuộc: phụ thuộc vào trừu tượng, không phụ thuộc vào class cụ thể. Nguyên lý tôi dùng nhiều nhất là đơn trách nhiệm, ví dụ tách một class đơn hàng khổng lồ thành các đối tượng tính giá, thanh toán và thông báo."
+    phrases: ["single responsibility", "open-closed", "Liskov substitution", "dependency inversion"]
+  - slug: polymorphism-example
+    track: oop
+    seniorities: [fresher, junior]
+    q: "Give a real example of polymorphism from your code."
+    q_vi: "Hãy đưa một ví dụ thực tế về đa hình trong code của bạn."
+    tips: "Chọn ví dụ cụ thể, ngắn. Cho thấy lợi ích: thêm loại mới không phải sửa nơi gọi (bỏ được chuỗi if/else theo loại)."
+    answer: "In an export feature, we had CSV, Excel and PDF exporters. Each class had the same export method, but each one built the file differently. The controller just called export on whichever exporter it received, so adding a new format didn't require changing the controller. It replaced a long if-else chain on the file type."
+    answer_vi: "Trong một tính năng xuất dữ liệu, chúng tôi có các bộ xuất CSV, Excel và PDF. Mỗi class có cùng một method export, nhưng mỗi class tạo tệp theo cách khác nhau. Controller chỉ gọi export trên bất kỳ bộ xuất nào nó nhận được, nên thêm định dạng mới không cần sửa controller. Cách này thay thế cho một chuỗi if-else dài theo loại tệp."
+    phrases: ["the same export method", "differently", "didn't require changing", "if-else chain"]
+  - slug: design-pattern-used
+    track: oop
+    seniorities: [junior, senior]
+    q: "Which design patterns have you used, and why?"
+    q_vi: "Bạn đã dùng những design pattern nào, và vì sao?"
+    tips: "Chọn 1–2 pattern bạn thật sự đã dùng (Strategy, Observer, Factory, Adapter, Decorator...). Nói vấn đề, cách pattern giải quyết và đánh đổi. Tránh liệt kê tên mà không có ví dụ."
+    answer: "I've used the Strategy pattern for shipping fees: each carrier had its own strategy object, and we chose one at runtime, which made adding a carrier easy. I've also used the Adapter pattern to wrap two payment providers behind one interface, so the rest of the code didn't care which provider we used. I try not to add patterns too early, though, because they also add complexity."
+    answer_vi: "Tôi đã dùng Strategy pattern cho phí vận chuyển: mỗi hãng vận chuyển có một đối tượng chiến lược riêng, và chúng tôi chọn một cái lúc chạy, giúp việc thêm hãng mới rất dễ. Tôi cũng dùng Adapter pattern để bọc hai nhà cung cấp thanh toán sau một interface chung, nên phần còn lại của code không cần quan tâm đang dùng nhà cung cấp nào. Tuy vậy, tôi cố gắng không thêm pattern quá sớm, vì chúng cũng làm tăng độ phức tạp."
+    phrases: ["the Strategy pattern", "the Adapter pattern", "behind one interface", "add complexity"]
+  # ---------------- System design ----------------
+  - slug: design-url-shortener
+    track: system_design
+    seniorities: [senior]
+    q: "How would you design a URL shortener?"
+    q_vi: "Bạn sẽ thiết kế một dịch vụ rút gọn link như thế nào?"
+    tips: "Đi theo khung: làm rõ yêu cầu và quy mô → API → lưu trữ và cách tạo mã ngắn → đọc nhanh bằng cache → mở rộng và độ tin cậy → đánh đổi. Hỏi lại người phỏng vấn trước khi thiết kế."
+    answer: "First, I'd clarify the requirements: how many links per day, how long they live, and whether we need analytics. The core API is one endpoint to create a short code and one redirect endpoint. I'd generate codes from a unique ID encoded in base 62 and store the mapping in a database. Since reads far outnumber writes, I'd put a cache in front of the redirect path. To scale, I'd run stateless app servers behind a load balancer and add read replicas, and I'd write click analytics asynchronously so redirects stay fast."
+    answer_vi: "Đầu tiên, tôi sẽ làm rõ yêu cầu: bao nhiêu link mỗi ngày, link tồn tại bao lâu, và có cần thống kê không. API cốt lõi gồm một endpoint tạo mã ngắn và một endpoint chuyển hướng. Tôi sẽ tạo mã từ một ID duy nhất mã hóa base 62 và lưu ánh xạ trong cơ sở dữ liệu. Vì lượng đọc nhiều hơn hẳn lượng ghi, tôi sẽ đặt bộ nhớ đệm trước đường chuyển hướng. Để mở rộng, tôi chạy các máy chủ ứng dụng không trạng thái sau bộ cân bằng tải và thêm bản sao chỉ đọc, đồng thời ghi thống kê lượt nhấp bất đồng bộ để chuyển hướng luôn nhanh."
+    phrases: ["clarify the requirements", "reads far outnumber writes", "a cache", "stateless app servers"]
+  - slug: scale-read-heavy
+    track: system_design
+    seniorities: [senior]
+    q: "Our traffic grew ten times. How would you scale the system?"
+    q_vi: "Lưu lượng tăng gấp mười lần. Bạn sẽ mở rộng hệ thống như thế nào?"
+    tips: "Bắt đầu bằng đo để tìm điểm nghẽn thật. Sau đó: mở rộng ngang tầng ứng dụng, cache, bản sao đọc, hàng đợi cho việc nặng, CDN cho tài nguyên tĩnh; cuối cùng mới tính đến phân mảnh dữ liệu. Nói về chi phí và độ phức tạp."
+    answer: "I'd start by measuring where the bottleneck actually is, instead of scaling everything. If the app servers are the limit, I'd make them stateless and scale horizontally behind the load balancer. For the database, I'd add caching and read replicas first, move heavy work to background queues, and serve static files from a CDN. Sharding is powerful but adds a lot of complexity, so I'd only consider it when the simpler steps aren't enough."
+    answer_vi: "Tôi sẽ bắt đầu bằng việc đo xem điểm nghẽn thực sự nằm ở đâu, thay vì mở rộng mọi thứ. Nếu máy chủ ứng dụng là giới hạn, tôi làm chúng không trạng thái và mở rộng theo chiều ngang sau bộ cân bằng tải. Với cơ sở dữ liệu, tôi thêm bộ nhớ đệm và bản sao chỉ đọc trước, chuyển việc nặng sang hàng đợi nền, và phục vụ tệp tĩnh qua CDN. Phân mảnh dữ liệu rất mạnh nhưng làm tăng độ phức tạp đáng kể, nên tôi chỉ cân nhắc khi các bước đơn giản hơn không đủ."
+    phrases: ["where the bottleneck actually is", "scale horizontally", "read replicas", "a lot of complexity"]
+  - slug: handle-failures
+    track: system_design
+    seniorities: [senior]
+    q: "How do you design a system that keeps working when a dependency fails?"
+    q_vi: "Bạn thiết kế hệ thống vẫn hoạt động khi một dịch vụ phụ thuộc bị lỗi như thế nào?"
+    tips: "Nêu các kỹ thuật: timeout, retry có giãn cách, circuit breaker, hàng đợi, giảm chức năng có kiểm soát (graceful degradation), giám sát và cảnh báo. Kèm ví dụ."
+    answer: "I assume every dependency will fail at some point. Every external call gets a timeout, and retries use exponential backoff so we don't overload a struggling service. A circuit breaker stops calling a dependency that keeps failing and gives it time to recover. Where possible, I degrade gracefully, for example showing cached recommendations instead of an error page. And good monitoring and alerts tell us about the problem before customers do."
+    answer_vi: "Tôi mặc định rằng mọi dịch vụ phụ thuộc rồi sẽ có lúc lỗi. Mọi lời gọi ra bên ngoài đều có timeout, và việc thử lại dùng giãn cách tăng dần theo cấp số nhân để không làm quá tải một dịch vụ đang gặp khó. Circuit breaker ngừng gọi một dịch vụ liên tục lỗi và cho nó thời gian hồi phục. Khi có thể, tôi giảm chức năng có kiểm soát, ví dụ hiển thị gợi ý đã lưu trong bộ nhớ đệm thay vì trang lỗi. Và giám sát cùng cảnh báo tốt giúp chúng ta biết vấn đề trước khách hàng."
+    phrases: ["every dependency will fail", "a timeout", "exponential backoff", "a circuit breaker", "degrade gracefully"]
+  - slug: technical-trade-offs
+    track: system_design
+    seniorities: [senior]
+    q: "Tell me about a technical trade-off you made."
+    q_vi: "Hãy kể về một lựa chọn đánh đổi kỹ thuật bạn đã thực hiện."
+    tips: "Nêu hai phương án, tiêu chí bạn dùng để chọn (thời gian, chi phí, rủi ro, khả năng mở rộng), quyết định cuối cùng, và bạn đã giảm thiểu nhược điểm thế nào. Thừa nhận nhược điểm là dấu hiệu của senior."
+    answer: "We had to choose between building our own search with PostgreSQL full-text search or adding Elasticsearch. Elasticsearch had better ranking, but it meant another system to run and keep in sync. Our data was small and the team was small, so we chose PostgreSQL and accepted simpler ranking. We kept search behind one interface, so we could switch later. Two years later, it's still good enough."
+    answer_vi: "Chúng tôi phải chọn giữa tự xây tìm kiếm bằng full-text search của PostgreSQL hoặc thêm Elasticsearch. Elasticsearch xếp hạng tốt hơn, nhưng đồng nghĩa với thêm một hệ thống phải vận hành và giữ đồng bộ. Dữ liệu và nhóm của chúng tôi đều nhỏ, nên chúng tôi chọn PostgreSQL và chấp nhận cách xếp hạng đơn giản hơn. Chúng tôi đặt tìm kiếm sau một interface chung để có thể chuyển đổi sau. Hai năm sau, nó vẫn đủ tốt."
+    phrases: ["we had to choose between", "another system to run", "accepted simpler", "behind one interface"]

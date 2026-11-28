@@ -243,6 +243,49 @@ ALTER SEQUENCE public.events_id_seq OWNED BY public.events.id;
 
 
 --
+-- Name: interview_questions; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.interview_questions (
+    id bigint NOT NULL,
+    track character varying NOT NULL,
+    seniorities character varying[] DEFAULT '{}'::character varying[] NOT NULL,
+    question_en text NOT NULL,
+    question_vi text NOT NULL,
+    tips_vi text NOT NULL,
+    answer_en text NOT NULL,
+    answer_vi text NOT NULL,
+    key_phrases character varying[] DEFAULT '{}'::character varying[] NOT NULL,
+    slug character varying NOT NULL,
+    "position" integer DEFAULT 0 NOT NULL,
+    status character varying DEFAULT 'draft'::character varying NOT NULL,
+    created_at timestamp(6) without time zone NOT NULL,
+    updated_at timestamp(6) without time zone NOT NULL,
+    CONSTRAINT interview_questions_status_check CHECK (((status)::text = ANY ((ARRAY['draft'::character varying, 'reviewed'::character varying, 'published'::character varying])::text[]))),
+    CONSTRAINT interview_questions_track_check CHECK (((track)::text = ANY ((ARRAY['general'::character varying, 'javascript'::character varying, 'react'::character varying, 'vue'::character varying, 'web'::character varying, 'database'::character varying, 'ruby'::character varying, 'api'::character varying, 'oop'::character varying, 'system_design'::character varying])::text[])))
+);
+
+
+--
+-- Name: interview_questions_id_seq; Type: SEQUENCE; Schema: public; Owner: -
+--
+
+CREATE SEQUENCE public.interview_questions_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+--
+-- Name: interview_questions_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: -
+--
+
+ALTER SEQUENCE public.interview_questions_id_seq OWNED BY public.interview_questions.id;
+
+
+--
 -- Name: it_scenarios; Type: TABLE; Schema: public; Owner: -
 --
 
@@ -1176,6 +1219,13 @@ ALTER TABLE ONLY public.events ALTER COLUMN id SET DEFAULT nextval('public.event
 
 
 --
+-- Name: interview_questions id; Type: DEFAULT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.interview_questions ALTER COLUMN id SET DEFAULT nextval('public.interview_questions_id_seq'::regclass);
+
+
+--
 -- Name: it_scenarios id; Type: DEFAULT; Schema: public; Owner: -
 --
 
@@ -1397,6 +1447,14 @@ ALTER TABLE ONLY public.content_reports
 
 ALTER TABLE ONLY public.events
     ADD CONSTRAINT events_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: interview_questions interview_questions_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.interview_questions
+    ADD CONSTRAINT interview_questions_pkey PRIMARY KEY (id);
 
 
 --
@@ -1704,6 +1762,27 @@ CREATE INDEX index_events_on_user_id ON public.events USING btree (user_id);
 --
 
 CREATE INDEX index_events_on_user_id_and_created_at ON public.events USING btree (user_id, created_at);
+
+
+--
+-- Name: index_interview_questions_on_seniorities; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX index_interview_questions_on_seniorities ON public.interview_questions USING gin (seniorities);
+
+
+--
+-- Name: index_interview_questions_on_slug; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE UNIQUE INDEX index_interview_questions_on_slug ON public.interview_questions USING btree (slug);
+
+
+--
+-- Name: index_interview_questions_on_track_and_position; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX index_interview_questions_on_track_and_position ON public.interview_questions USING btree (track, "position");
 
 
 --
@@ -2356,6 +2435,7 @@ ALTER TABLE ONLY public.vocabulary_collocations
 SET search_path TO "$user", public;
 
 INSERT INTO "schema_migrations" (version) VALUES
+('20261128100001'),
 ('20261128090001'),
 ('20261114220002'),
 ('20261114220001'),

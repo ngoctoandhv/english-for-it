@@ -139,3 +139,9 @@ beginner, elementary and intermediate are still accepted and mapped to a1, a2 an
 `GET /path` returns four levels; the next step is the first open unit at or above the learner's level (easier units stay open). New words in a session
 come at or below the learner's level first. `GET /placement` asks 3 A1, 3 A2, 2 B1 and 2 B2 words; `POST /placement/answers` returns `by_level` and suggests
 the highest level passed (60%) with every level below it passed too. CSV import accepts a `level` column.
+
+## Interview practice
+- `GET /interview/questions?track=&seniority=`: published interview questions. `track` is one track (`general`, `javascript`, `react`, `vue`, `web`, `database`, `ruby`, `api`, `oop`, `system_design`) or a group (`frontend`, `backend`); `seniority` is `intern`, `fresher`, `junior` or `senior`. Each question has `question_en/vi`, `tips_vi` (how to answer), `answer_en/vi` (model answer, with Kokoro audio), `key_phrases` and `seniorities`.
+- `GET /interview/summary`: counts per track and seniority.
+- Admin: `/admin/interview` (CRUD + audio).
+- The web page `/interview` records the learner's spoken answer in the browser and marks which key phrases the transcript contains (`phrasesUsed` in `web/src/lib/speaking/compare.ts`). Nothing is uploaded.

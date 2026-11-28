@@ -4,7 +4,7 @@ require "rails_helper"
 # These do not prove the English is right; they catch broken references, missing fields and inconsistent data.
 RSpec.describe "Seed content" do
   root = Rails.root.join("db/seeds")
-  files = %w[it_vocabulary it_vocabulary_2 it_vocabulary_3 it_vocabulary_4].map { |f| YAML.load_file(root.join("#{f}.yml")) }
+  files = %w[it_vocabulary it_vocabulary_2 it_vocabulary_3 it_vocabulary_4 it_vocabulary_5].map { |f| YAML.load_file(root.join("#{f}.yml")) }
   words = files.flat_map { |d| d["words"] }
   categories = files.flat_map { |d| d["categories"].map { |c| c["slug"] } }
   collections = files.flat_map { |d| d["collections"] }
@@ -138,6 +138,37 @@ RSpec.describe "Seed content" do
         issues
       end
       expect(problems).to be_empty
+    end
+  end
+
+  describe "interview questions" do
+    questions = YAML.load_file(root.join("interview.yml"))["questions"]
+
+    it "have unique slugs, a known track, known seniorities and every text field" do
+      expect(questions.map { |q| q["slug"] }.tally.select { |_, n| n > 1 }).to be_empty
+      problems = questions.flat_map do |q|
+        issues = []
+        issues << "#{q['slug']}: track #{q['track']}" unless InterviewQuestion::TRACKS.include?(q["track"])
+        issues << "#{q['slug']}: seniorities #{q['seniorities']}" if Array(q["seniorities"]).empty? || (Array(q["seniorities"]) - InterviewQuestion::SENIORITIES).any?
+        %w[q q_vi tips answer answer_vi].each { |k| issues << "#{q['slug']}: missing #{k}" if q[k].blank? }
+        issues << "#{q['slug']}: fewer than 3 key phrases" if Array(q["phrases"]).size < 3
+        issues
+      end
+      expect(problems).to be_empty
+    end
+
+    it "use every key phrase in the model answer, so learners can hear and copy it" do
+      missing = questions.flat_map do |q|
+        Array(q["phrases"]).reject { |p| q["answer"].downcase.include?(p.downcase) }.map { |p| "#{q['slug']}: '#{p}'" }
+      end
+      expect(missing).to be_empty
+    end
+
+    it "cover every track and give each seniority enough questions" do
+      expect(InterviewQuestion::TRACKS - questions.map { |q| q["track"] }).to be_empty
+      InterviewQuestion::SENIORITIES.each do |s|
+        expect(questions.count { |q| q["seniorities"].include?(s) }).to be >= 15
+      end
     end
   end
 end

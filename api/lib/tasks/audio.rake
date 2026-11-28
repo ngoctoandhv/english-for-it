@@ -35,6 +35,10 @@ namespace :audio do
       entries << tagged({ file: clip_name(NARRATOR_VOICE, phrase.text_en), voice: NARRATOR_VOICE, text: phrase.text_en }, phrase)
     end
 
+    InterviewQuestion.published.find_each do |q|
+      entries << tagged({ file: clip_name(NARRATOR_VOICE, q.answer_en), voice: NARRATOR_VOICE, text: q.answer_en }, q)
+    end
+
     ListeningLesson.published.find_each do |lesson|
       lines = transcript_lines(lesson.transcript_en)
       voices = speaker_voices(lines.map(&:first))
