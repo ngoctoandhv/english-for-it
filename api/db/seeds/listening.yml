@@ -411,3 +411,46 @@ lessons:
       - { prompt: "What weakness does Duc find?", choices: ["The load balancer is too slow.", "The database is a single point of failure.", "There are too many API servers.", "The code has no tests."], correct: 1 }
       - { prompt: "Why will payments read from the primary database?", choices: ["It is cheaper.", "The replica may show old data.", "The replica is in another country.", "The primary is faster."], correct: 1 }
       - { prompt: "Why must retries be idempotent?", choices: ["To make the API faster", "To avoid duplicate orders", "To save memory", "To pass code review"], correct: 1 }
+  # Job interviews. DRAFT.
+  - title: "A Behavioral Interview"
+    level: b1
+    description: "A candidate answers a question about a difficult deadline. Listen for the STAR structure."
+    transcript_en: |
+      Interviewer: Tell me about a time you had to work under a tight deadline.
+      Candidate: Sure. Last year, a client moved our launch date forward by two weeks.
+      Interviewer: That sounds stressful. What did you do?
+      Candidate: First, I broke the work into small tasks and agreed with my lead on what must be ready for launch. Then I raised one risk early: the payment page needed more testing.
+      Interviewer: And the result?
+      Candidate: We launched on time with the core features, and we moved two small items to the next sprint. The client was happy, and we didn't have any serious bugs.
+    transcript_vi: |
+      Người phỏng vấn: Hãy kể về một lần bạn phải làm việc với hạn chót rất gấp.
+      Ứng viên: Vâng. Năm ngoái, khách hàng đẩy ngày ra mắt sớm hơn hai tuần.
+      Người phỏng vấn: Nghe căng thẳng nhỉ. Bạn đã làm gì?
+      Ứng viên: Trước tiên, tôi chia công việc thành các phần nhỏ và thống nhất với trưởng nhóm những gì bắt buộc phải có khi ra mắt. Sau đó tôi nêu sớm một rủi ro: trang thanh toán cần được kiểm thử thêm.
+      Người phỏng vấn: Và kết quả thế nào?
+      Ứng viên: Chúng tôi ra mắt đúng hạn với các tính năng cốt lõi, và dời hai việc nhỏ sang sprint sau. Khách hàng hài lòng, và chúng tôi không gặp lỗi nghiêm trọng nào.
+    questions:
+      - { prompt: "What was the situation?", choices: ["The team lost a member.", "The client moved the launch date earlier.", "The server crashed.", "The budget was cut."], correct: 1 }
+      - { prompt: "What risk did the candidate raise?", choices: ["The design was ugly.", "The payment page needed more testing.", "The team was too small.", "The client was unhappy."], correct: 1 }
+      - { prompt: "What was the result?", choices: ["They launched late.", "They launched on time with the core features.", "They cancelled the project.", "They found many serious bugs."], correct: 1 }
+  - title: "A Frontend Technical Interview"
+    level: b1
+    description: "An interviewer asks about closures and the event loop. Listen for how the candidate explains and handles a gap."
+    transcript_en: |
+      Interviewer: Can you explain what a closure is?
+      Candidate: A closure is a function that remembers the variables from the scope where it was created. For example, a counter function can keep a private count.
+      Interviewer: Good. Why does a resolved promise run before a setTimeout with zero delay?
+      Candidate: Because of the event loop. Promise callbacks are microtasks, and the loop runs all microtasks before it takes the next task, like a timer.
+      Interviewer: Have you used Web Workers?
+      Candidate: I have not worked with them in a project, but I know they run scripts on a separate thread, so heavy work doesn't block the page.
+    transcript_vi: |
+      Người phỏng vấn: Bạn có thể giải thích closure là gì không?
+      Ứng viên: Closure là một hàm ghi nhớ các biến từ phạm vi nơi nó được tạo ra. Ví dụ, một hàm đếm có thể giữ một biến đếm riêng.
+      Người phỏng vấn: Tốt. Vì sao một promise đã resolve chạy trước setTimeout với độ trễ bằng không?
+      Ứng viên: Vì event loop. Callback của promise là microtask, và vòng lặp chạy hết các microtask trước khi lấy tác vụ tiếp theo, như một bộ hẹn giờ.
+      Người phỏng vấn: Bạn đã dùng Web Worker chưa?
+      Ứng viên: Tôi chưa dùng chúng trong dự án nào, nhưng tôi biết chúng chạy script trên một luồng riêng, nên việc nặng không chặn trang.
+    questions:
+      - { prompt: "What example does the candidate give for a closure?", choices: ["A search box", "A counter with a private count", "A login form", "A timer"], correct: 1 }
+      - { prompt: "Why does the promise run first?", choices: ["It is faster.", "Promise callbacks are microtasks.", "setTimeout is broken.", "The browser is slow."], correct: 1 }
+      - { prompt: "How does the candidate answer the question about Web Workers?", choices: ["He refuses to answer.", "He says he is an expert.", "He is honest and explains what he knows.", "He changes the topic."], correct: 2 }

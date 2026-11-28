@@ -554,3 +554,36 @@ test("CEFR levels: A1-B2 in onboarding, the path and the library filter", async 
   await page.getByLabel("Level").selectOption("b2");
   await expect(page.locator("main li").first()).toContainText("B2");
 });
+
+test("interview practice: filter by level and type, see tips, model answer and key phrases", async ({ page }) => {
+  await page.goto("/login");
+  await page.getByLabel("Email").fill("learner@example.test");
+  await page.getByLabel("Password").fill("dev-password-123");
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page.getByRole("heading", { name: /^Today/ })).toBeVisible();
+
+  await page.goto("/practice");
+  await page.getByRole("link", { name: /^Interview practice/ }).click();
+  await expect(page.getByRole("heading", { name: "Interview practice" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Senior", exact: true }).click();
+  await page.getByRole("button", { name: "System design", exact: true }).click();
+  await expect(page.getByTestId("question-list").locator("li")).toHaveCount(4);
+  await page.getByTestId("question-list").getByRole("button", { name: /URL shortener/ }).click();
+
+  const practice = page.getByTestId("answer-practice");
+  await expect(practice.getByText("How would you design a URL shortener?")).toBeVisible();
+  await expect(practice.getByTestId("key-phrases")).toContainText("clarify the requirements");
+  await expect(practice.getByRole("button", { name: "Answer out loud" })).toBeVisible();
+  await practice.getByRole("button", { name: "How to answer" }).click();
+  await expect(practice.getByText(/làm rõ yêu cầu/)).toBeVisible();
+  await practice.getByRole("button", { name: "Model answer" }).click();
+  await expect(practice.getByTestId("model-answer").locator("mark").first()).toBeVisible();
+
+  await page.getByRole("button", { name: "Fresher", exact: true }).click();
+  await page.getByRole("button", { name: "React", exact: true }).click();
+  await expect(page.getByTestId("question-list")).toContainText("props and state");
+
+  await page.goto("/path");
+  await expect(page.getByText("Frontend Interview").first()).toBeVisible();
+});

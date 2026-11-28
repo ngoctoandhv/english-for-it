@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { compareSpeech } from "./compare";
+import { compareSpeech, phrasesUsed } from "./compare";
 
 describe("compareSpeech", () => {
   it("scores an exact match as 100 and ignores case and punctuation", () => {
@@ -31,5 +31,25 @@ describe("compareSpeech", () => {
     const r = compareSpeech("Any blockers?", "");
     expect(r.score).toBe(0);
     expect(r.words.every((w) => !w.ok)).toBe(true);
+  });
+});
+
+describe("phrasesUsed", () => {
+  it("finds key phrases regardless of case, punctuation and contractions", () => {
+    const r = phrasesUsed("Well, I am now looking for a role with bigger challenges. In my current role I led a team!", [
+      "I'm now looking for",
+      "in my current role",
+      "years of experience",
+    ]);
+    expect(r).toEqual([
+      { phrase: "I'm now looking for", used: true },
+      { phrase: "in my current role", used: true },
+      { phrase: "years of experience", used: false },
+    ]);
+  });
+
+  it("matches whole words only", () => {
+    expect(phrasesUsed("I led the project", ["I le"])[0].used).toBe(false);
+    expect(phrasesUsed("", ["anything"])[0].used).toBe(false);
   });
 });

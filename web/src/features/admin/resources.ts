@@ -226,4 +226,30 @@ RESOURCES.push({
   ],
 });
 
+RESOURCES.push({
+  key: "interview",
+  label: "Interview questions",
+  path: "interview",
+  paramKey: "question",
+  hasAudio: true,
+  columns: [
+    { label: "Question", value: (r) => str(r.question_en) },
+    { label: "Track", value: (r) => str(r.track) },
+    { label: "Levels", value: (r) => ((r.seniorities as string[] | undefined) ?? []).join(", ") },
+    { label: "Status", value: (r) => str(r.status) },
+  ],
+  fields: [
+    { kind: "select", name: "track", label: "Track", required: true, options: ["general", "javascript", "react", "vue", "web", "database", "ruby", "api", "oop", "system_design"].map((v) => ({ value: v, label: v })) },
+    { kind: "lines", name: "seniorities", label: "Levels (one per line)", hint: "intern, fresher, junior, senior" },
+    { kind: "textarea", name: "question_en", label: "Question (English)", required: true },
+    { kind: "textarea", name: "question_vi", label: "Question (Vietnamese)", required: true },
+    { kind: "textarea", name: "tips_vi", label: "How to answer (Vietnamese)", required: true },
+    { kind: "textarea", name: "answer_en", label: "Model answer (English)", required: true },
+    { kind: "textarea", name: "answer_vi", label: "Model answer (Vietnamese)", required: true },
+    { kind: "lines", name: "key_phrases", label: "Key phrases (one per line)", hint: "Each phrase should appear in the model answer." },
+    { kind: "number", name: "position", label: "Position" },
+    { kind: "select", name: "status", label: "Status", options: STATUS, required: true },
+  ],
+});
+
 export const findResource = (key: string) => RESOURCES.find((r) => r.key === key);

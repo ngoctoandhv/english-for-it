@@ -38,6 +38,8 @@ Rails.application.routes.draw do
       post "internal/reminders", to: "internal#reminders"
       post "events", to: "events#create"
       post "reports", to: "reports#create"
+      get "interview/questions", to: "interview_questions#index"
+      get "interview/summary", to: "interview_questions#summary"
       get "placement", to: "placement#show"
       post "placement/answers", to: "placement#answers"
       get "quizzes/quick", to: "quizzes#quick"
@@ -64,6 +66,12 @@ Rails.application.routes.draw do
         resources :categories, controller: "vocabulary_categories", except: %i[new edit]
         post "words/import", to: "word_imports#create"
         resources :units, controller: "path_units", except: %i[new edit]
+        resources :interview, controller: "interview_questions", except: %i[new edit] do
+          member do
+            post :audio
+            delete :audio, action: :remove_audio
+          end
+        end
         resources :words, controller: "vocabulary_words", except: %i[new edit] do
           member do
             post :audio

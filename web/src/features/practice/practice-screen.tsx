@@ -12,6 +12,7 @@ export function PracticeScreen() {
     { href: "/listening", title: t("nav.listening"), text: t("dash.listening") },
     { href: "/scenarios", title: t("nav.scenarios"), text: t("dash.scenarios") },
     { href: "/quiz", title: t("dash.quiz"), text: t("dash.quizText") },
+    { href: "/interview", title: t("interview.title"), text: t("interview.short") },
   ];
   return (
     <AppShell>

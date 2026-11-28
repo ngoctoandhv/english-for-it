@@ -273,3 +273,88 @@ scenarios:
       - { speaker: You, role: you, en: "It's worth noting that checkout always reads the price from the database, whereas product pages use the cache.", vi: "Cần lưu ý rằng lúc thanh toán luôn đọc giá từ cơ sở dữ liệu, trong khi đó trang sản phẩm dùng bộ nhớ đệm.", tip: "'Whereas' compares two cases in one sentence." }
       - { speaker: Architect, role: other, en: "That sounds reasonable. What's the expected gain?", vi: "Nghe hợp lý. Lợi ích dự kiến là gì?" }
       - { speaker: You, role: you, en: "To sum up, we expect database load to drop by about sixty percent, with no stale prices at checkout.", vi: "Tóm lại, chúng tôi kỳ vọng tải cơ sở dữ liệu giảm khoảng sáu mươi phần trăm, và không có giá cũ khi thanh toán.", tip: "End with 'To sum up' and the key number." }
+  # Job interviews (mock interviews). DRAFT.
+  - slug: fresher-interview
+    title: "Mock Interview: Fresher Developer"
+    level: a2
+    description: "Your first job interview: introduce yourself, talk about a school project and ask a question."
+    situation: "You graduated this year. A hiring manager interviews you for a fresher developer role."
+    lines:
+      - { speaker: Interviewer, role: other, en: "Thanks for coming. Can you tell me a little about yourself?", vi: "Cảm ơn bạn đã đến. Bạn giới thiệu một chút về bản thân được không?" }
+      - { speaker: You, role: you, en: "Sure. I graduated in software engineering this year. I like building web apps, and I mostly use JavaScript and React.", vi: "Vâng. Em tốt nghiệp ngành kỹ thuật phần mềm năm nay. Em thích làm ứng dụng web, và chủ yếu dùng JavaScript và React.", tip: "Short and positive: what you studied, what you like, what you use." }
+      - { speaker: Interviewer, role: other, en: "Tell me about a project you are proud of.", vi: "Hãy kể về một dự án bạn tự hào." }
+      - { speaker: You, role: you, en: "For my final project, our team of three built a library booking app. I built the frontend and connected it to the API.", vi: "Trong đồ án tốt nghiệp, nhóm ba người của em làm ứng dụng đặt chỗ thư viện. Em làm frontend và kết nối với API.", tip: "Say the team size and exactly what YOU did." }
+      - { speaker: Interviewer, role: other, en: "What was difficult about it?", vi: "Điều gì khó khăn trong dự án đó?" }
+      - { speaker: You, role: you, en: "Handling errors from the API was hard at first. I learned to show clear messages and to test the slow and failed cases.", vi: "Lúc đầu xử lý lỗi từ API khá khó. Em đã học cách hiển thị thông báo rõ ràng và thử các trường hợp chậm và lỗi.", tip: "Name the difficulty, then what you learned." }
+      - { speaker: Interviewer, role: other, en: "Good. Do you have any questions for us?", vi: "Tốt. Bạn có câu hỏi nào cho chúng tôi không?" }
+      - { speaker: You, role: you, en: "Yes. How do new developers learn here? Is there a mentor in the first months?", vi: "Dạ có. Lập trình viên mới học hỏi ở đây như thế nào ạ? Có người hướng dẫn trong những tháng đầu không ạ?", tip: "Always ask one question; asking about learning shows motivation." }
+  - slug: behavioral-interview
+    title: "Mock Interview: Behavioral Questions"
+    level: b1
+    description: "Answer 'tell me about a time…' questions with the STAR method."
+    situation: "A team lead asks you behavioral questions in the second round."
+    lines:
+      - { speaker: Interviewer, role: other, en: "Tell me about a time you disagreed with a teammate.", vi: "Hãy kể về một lần bạn bất đồng với đồng nghiệp." }
+      - { speaker: You, role: you, en: "Sure. In my last project, a teammate wanted to add a large library, and I thought it would slow down the page.", vi: "Vâng. Trong dự án gần nhất, một đồng nghiệp muốn thêm một thư viện lớn, còn tôi nghĩ nó sẽ làm trang chậm đi.", tip: "S and T: set the situation in one or two sentences." }
+      - { speaker: Interviewer, role: other, en: "What did you do?", vi: "Bạn đã làm gì?" }
+      - { speaker: You, role: you, en: "Instead of arguing in the pull request, I suggested a short call. We measured the bundle size together and compared two options.", vi: "Thay vì tranh luận trong pull request, tôi đề nghị một cuộc gọi ngắn. Chúng tôi cùng đo kích thước gói và so sánh hai phương án.", tip: "A: say what YOU did, with action verbs." }
+      - { speaker: Interviewer, role: other, en: "And what was the result?", vi: "Và kết quả thế nào?" }
+      - { speaker: You, role: you, en: "We chose a smaller library, and the page loaded about a second faster. We also started writing short notes about decisions like this.", vi: "Chúng tôi chọn một thư viện nhỏ hơn, và trang tải nhanh hơn khoảng một giây. Chúng tôi cũng bắt đầu ghi chú ngắn về những quyết định như vậy.", tip: "R: end with a result, ideally a number, and what changed." }
+      - { speaker: Interviewer, role: other, en: "What would you do differently next time?", vi: "Lần sau bạn sẽ làm khác đi điều gì?" }
+      - { speaker: You, role: you, en: "I would raise the concern earlier, during planning, so we wouldn't have to rewrite code.", vi: "Tôi sẽ nêu mối lo ngại sớm hơn, ngay từ lúc lên kế hoạch, để không phải viết lại code.", tip: "Show you reflect and improve." }
+  - slug: frontend-technical-interview
+    title: "Mock Interview: Frontend"
+    level: b1
+    description: "Explain React and JavaScript concepts clearly, and handle a question you can't fully answer."
+    situation: "A senior frontend engineer asks you technical questions."
+    lines:
+      - { speaker: Interviewer, role: other, en: "What's the difference between props and state in React?", vi: "Props và state trong React khác nhau thế nào?" }
+      - { speaker: You, role: you, en: "Props come from the parent and are read-only. State belongs to the component, and when it changes, React re-renders the component.", vi: "Props đến từ component cha và chỉ đọc. State thuộc về component, và khi nó thay đổi, React render lại component.", tip: "Answer in two short sentences first; add detail only if asked." }
+      - { speaker: Interviewer, role: other, en: "When does useEffect run?", vi: "useEffect chạy khi nào?" }
+      - { speaker: You, role: you, en: "After the render. With an empty dependency array it runs once, and with values in the array it runs again when they change.", vi: "Sau khi render. Với mảng phụ thuộc rỗng nó chạy một lần, và với các giá trị trong mảng nó chạy lại khi chúng thay đổi.", tip: "Give the rule, then the cases." }
+      - { speaker: Interviewer, role: other, en: "Have you used server components?", vi: "Bạn đã dùng server component chưa?" }
+      - { speaker: You, role: you, en: "I have not worked with them in production, but I know they render on the server and send less JavaScript to the browser. I'd be happy to learn more.", vi: "Tôi chưa dùng chúng trong môi trường thật, nhưng tôi biết chúng render trên máy chủ và gửi ít JavaScript hơn tới trình duyệt. Tôi rất sẵn lòng học thêm.", tip: "Be honest, then say what you DO know." }
+      - { speaker: Interviewer, role: other, en: "How would you speed up a slow list with thousands of rows?", vi: "Bạn sẽ tăng tốc một danh sách chậm có hàng nghìn dòng như thế nào?" }
+      - { speaker: You, role: you, en: "First I would measure with the profiler. Then I would use virtualization, so only the visible rows are rendered.", vi: "Trước tiên tôi đo bằng profiler. Sau đó tôi dùng kỹ thuật ảo hóa, để chỉ render những dòng đang hiển thị.", tip: "'First I would measure' shows a senior habit." }
+  - slug: backend-technical-interview
+    title: "Mock Interview: Backend"
+    level: b1
+    description: "Talk about indexes, N+1 queries and transactions like a backend engineer."
+    situation: "A backend lead interviews you about databases and Rails."
+    lines:
+      - { speaker: Interviewer, role: other, en: "A page is slow. How do you find out why?", vi: "Một trang bị chậm. Bạn tìm nguyên nhân như thế nào?" }
+      - { speaker: You, role: you, en: "I check the logs for slow queries, then run EXPLAIN ANALYZE to see the query plan.", vi: "Tôi xem log để tìm truy vấn chậm, rồi chạy EXPLAIN ANALYZE để xem kế hoạch truy vấn.", tip: "Name concrete tools: logs, EXPLAIN ANALYZE." }
+      - { speaker: Interviewer, role: other, en: "The logs show hundreds of small queries. What's happening?", vi: "Log cho thấy hàng trăm truy vấn nhỏ. Chuyện gì đang xảy ra?" }
+      - { speaker: You, role: you, en: "That sounds like an N+1 query. I would use eager loading with includes, so the related records load in one query.", vi: "Có vẻ là lỗi truy vấn N+1. Tôi sẽ dùng eager loading với includes, để các bản ghi liên quan được tải trong một truy vấn.", tip: "'That sounds like…' is a natural way to give a diagnosis." }
+      - { speaker: Interviewer, role: other, en: "When would you use a database transaction?", vi: "Khi nào bạn dùng transaction trong cơ sở dữ liệu?" }
+      - { speaker: You, role: you, en: "When several changes must all succeed or all fail, like creating an order and reducing the stock.", vi: "Khi nhiều thay đổi phải cùng thành công hoặc cùng thất bại, như tạo đơn hàng và giảm số lượng tồn kho.", tip: "Give a real example right after the rule." }
+      - { speaker: Interviewer, role: other, en: "Good. And where do you put business logic in Rails?", vi: "Tốt. Và bạn đặt logic nghiệp vụ ở đâu trong Rails?" }
+      - { speaker: You, role: you, en: "I keep controllers thin. Simple rules go in models, and bigger workflows go in service objects that are easy to test.", vi: "Tôi giữ controller mỏng. Quy tắc đơn giản đặt trong model, còn luồng xử lý lớn hơn đặt trong service object dễ kiểm thử.", tip: "Show a clear opinion with a reason." }
+  - slug: oop-technical-interview
+    title: "Mock Interview: OOP"
+    level: b1
+    description: "Explain OOP principles with examples, not memorized definitions."
+    situation: "The interviewer checks your object-oriented design skills."
+    lines:
+      - { speaker: Interviewer, role: other, en: "Can you name the four principles of OOP?", vi: "Bạn có thể kể tên bốn nguyên lý của OOP không?" }
+      - { speaker: You, role: you, en: "Encapsulation, abstraction, inheritance and polymorphism.", vi: "Đóng gói, trừu tượng, kế thừa và đa hình.", tip: "List them first, clearly." }
+      - { speaker: Interviewer, role: other, en: "Give me an example of polymorphism.", vi: "Cho tôi một ví dụ về đa hình." }
+      - { speaker: You, role: you, en: "We had email and SMS notifiers. Both had a send method, so the code could call send without checking the type.", vi: "Chúng tôi có notifier email và SMS. Cả hai đều có method send, nên code có thể gọi send mà không cần kiểm tra loại.", tip: "A real example beats a textbook definition." }
+      - { speaker: Interviewer, role: other, en: "Why do people prefer composition over inheritance?", vi: "Vì sao người ta ưu tiên composition hơn inheritance?" }
+      - { speaker: You, role: you, en: "Inheritance couples the child to the parent, so changes can break things. With composition, you can swap one part without touching the rest.", vi: "Kế thừa gắn chặt lớp con với lớp cha, nên thay đổi có thể làm hỏng nhiều thứ. Với composition, có thể thay một phần mà không động đến phần còn lại.", tip: "Explain the problem, then the benefit." }
+      - { speaker: Interviewer, role: other, en: "Which SOLID principle do you use most?", vi: "Bạn dùng nguyên lý SOLID nào nhiều nhất?" }
+      - { speaker: You, role: you, en: "Single responsibility. When a class does too much, I split it, for example into pricing, payment and notification objects.", vi: "Đơn trách nhiệm. Khi một class làm quá nhiều việc, tôi tách nó ra, ví dụ thành các đối tượng tính giá, thanh toán và thông báo.", tip: "Pick one principle and show how you apply it." }
+  - slug: system-design-interview
+    title: "Mock Interview: System Design (Senior)"
+    level: b2
+    description: "Lead a system design discussion: clarify, design, then talk about trade-offs."
+    situation: "A senior interview. You are asked to design a notification service."
+    lines:
+      - { speaker: Interviewer, role: other, en: "Let's design a service that sends notifications to our users.", vi: "Hãy cùng thiết kế một dịch vụ gửi thông báo cho người dùng." }
+      - { speaker: You, role: you, en: "Before I start, could I clarify the requirements? Which channels do we need, how many messages per day, and do they have to arrive instantly?", vi: "Trước khi bắt đầu, tôi có thể làm rõ yêu cầu không? Chúng ta cần những kênh nào, bao nhiêu tin mỗi ngày, và tin có phải đến ngay lập tức không?", tip: "Senior candidates always clarify scope first." }
+      - { speaker: Interviewer, role: other, en: "Email and push, about ten million a day, and a few seconds of delay is fine.", vi: "Email và thông báo đẩy, khoảng mười triệu tin mỗi ngày, và trễ vài giây là chấp nhận được." }
+      - { speaker: You, role: you, en: "Then I'd put a queue in the middle. The API accepts a request and returns quickly, and workers send messages through each provider.", vi: "Vậy tôi sẽ đặt một hàng đợi ở giữa. API nhận yêu cầu và trả về nhanh, còn các worker gửi tin qua từng nhà cung cấp.", tip: "Describe the high-level flow before details." }
+      - { speaker: Interviewer, role: other, en: "What if the email provider goes down?", vi: "Nếu nhà cung cấp email bị sập thì sao?" }
+      - { speaker: You, role: you, en: "Workers retry with exponential backoff, and a circuit breaker stops us from hammering the provider. Messages stay in the queue, so nothing is lost.", vi: "Worker thử lại với giãn cách tăng dần, và circuit breaker giúp không dồn dập gọi nhà cung cấp. Tin nhắn vẫn nằm trong hàng đợi nên không bị mất.", tip: "Name reliability patterns precisely." }
+      - { speaker: Interviewer, role: other, en: "How do you avoid sending the same message twice?", vi: "Làm sao tránh gửi cùng một tin hai lần?" }
+      - { speaker: You, role: you, en: "Each message gets an idempotency key, and workers record what they have sent. The trade-off is an extra database write per message, which is acceptable here.", vi: "Mỗi tin có một idempotency key, và worker ghi lại những gì đã gửi. Đánh đổi là thêm một lần ghi cơ sở dữ liệu cho mỗi tin, điều này chấp nhận được ở đây.", tip: "Always state the trade-off of your choice." }

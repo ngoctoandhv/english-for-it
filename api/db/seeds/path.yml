@@ -61,3 +61,15 @@ units:
       steps: [ { words: advanced-architecture }, { listening: "Designing for Failure" }, quiz ] }
   - { slug: presenting-and-writing, title: Presenting & Writing, level: b2, description: "Structure presentations and documents like a senior engineer.",
       steps: [ { words: presenting-and-writing }, { scenario: presenting-a-design }, quiz ] }
+  - { slug: first-job-interview, title: First Job Interview, level: a2, audiences: [interview], description: "Introduce yourself, talk about a school project and ask good questions in your first interview.",
+      steps: [ { words: job-interview }, { scenario: fresher-interview }, quiz ] }
+  - { slug: interview-language, title: Interview Language, level: b1, audiences: [interview], description: "Answer behavioral questions with the STAR method and handle hard questions calmly.",
+      steps: [ { words: interview-language }, { listening: "A Behavioral Interview" }, { scenario: behavioral-interview }, quiz ] }
+  - { slug: frontend-interview, title: Frontend Interview, level: b1, audiences: [interview, developer], description: "JavaScript, React and Vue questions, explained in clear English.",
+      steps: [ { words: frontend-interview }, { listening: "A Frontend Technical Interview" }, { scenario: frontend-technical-interview }, quiz ] }
+  - { slug: backend-interview, title: Backend Interview, level: b1, audiences: [interview, developer], description: "Databases, Rails and APIs: talk about indexes, N+1 queries and transactions.",
+      steps: [ { words: backend-interview }, { scenario: backend-technical-interview }, quiz ] }
+  - { slug: oop-interview, title: OOP Interview, level: b1, audiences: [interview, developer], description: "Explain OOP principles and design patterns with real examples.",
+      steps: [ { words: oop-interview }, { scenario: oop-technical-interview }, quiz ] }
+  - { slug: senior-interview, title: Senior Interview & System Design, level: b2, audiences: [interview], description: "Lead a system design discussion and talk about trade-offs like a senior engineer.",
+      steps: [ { words: advanced-architecture }, { scenario: system-design-interview }, quiz ] }
