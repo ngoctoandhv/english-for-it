@@ -19,7 +19,7 @@ module Path
         units = @units.select { |u| u.level == level }
         previous_unit_done = nil
         built = units.each_with_index.map do |unit, i|
-          unlocked =
+          unlocked = @user.all_units_open? ||
             if li < start_index then true
             elsif i.zero? then li == start_index || previous_level_done
             else previous_unit_done

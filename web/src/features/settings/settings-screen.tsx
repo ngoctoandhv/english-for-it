@@ -40,7 +40,7 @@ export function SettingsScreen() {
     e.preventDefault();
     const d = new FormData(e.currentTarget);
     try {
-      const res = await updateMe({ name: String(d.get("name")), level: String(d.get("level")), daily_goal_minutes: Number(d.get("goal")), focus_role: String(d.get("role")) as (typeof ROLES)[number], focus_goal: String(d.get("focus")) as (typeof FOCUS)[number], new_words_per_day: d.get("newWords") ? Number(d.get("newWords")) : null });
+      const res = await updateMe({ name: String(d.get("name")), level: String(d.get("level")), daily_goal_minutes: Number(d.get("goal")), focus_role: String(d.get("role")) as (typeof ROLES)[number], focus_goal: String(d.get("focus")) as (typeof FOCUS)[number], new_words_per_day: d.get("newWords") ? Number(d.get("newWords")) : null, all_units_open: d.get("allOpen") === "on" });
       setUser(res.user);
       setProfileMsg({ text: t("settings.saved") });
     } catch (err) {
@@ -138,6 +138,13 @@ export function SettingsScreen() {
               </select>
               <p className="text-sm text-muted-foreground">{t("settings.newWordsHint")}</p>
             </div>
+            <label className="flex items-start gap-3">
+              <input type="checkbox" name="allOpen" defaultChecked={user.all_units_open} className="mt-1 size-4 accent-primary" />
+              <span>
+                <span className="block text-sm font-medium">{t("settings.allOpen")}</span>
+                <span className="block text-sm text-muted-foreground">{t("settings.allOpenHint")}</span>
+              </span>
+            </label>
             <Link href="/placement" className="block text-sm text-primary underline underline-offset-4">{t("settings.retake")}</Link>
             <Button type="submit">{t("settings.save")}</Button>
             <Message text={profileMsg?.text ?? null} error={profileMsg?.error} />

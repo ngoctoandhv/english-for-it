@@ -160,4 +160,11 @@ RSpec.describe "Learning path", type: :request do
     expect(data["next_up"]["unit_title"]).to eq("First")
     expect(unit("hello")["status"]).to eq("available")
   end
+
+  it "opens every unit when the learner chooses to learn in any order" do
+    expect(unit("second")["status"]).to eq("locked")
+    patch "/api/v1/me", params: { user: { all_units_open: true } }, headers: headers, as: :json
+    expect(json["user"]["all_units_open"]).to be(true)
+    expect(overview["levels"].flat_map { |l| l["units"] }.map { |u| u["status"] }).not_to include("locked")
+  end
 end
