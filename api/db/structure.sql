@@ -965,6 +965,7 @@ CREATE TABLE public.users (
     reminder_last_sent_on date,
     recap_last_sent_on date,
     new_words_per_day integer,
+    all_units_open boolean DEFAULT false NOT NULL,
     CONSTRAINT users_goal_check CHECK ((daily_goal_minutes = ANY (ARRAY[5, 10, 15]))),
     CONSTRAINT users_level_check CHECK (((level IS NULL) OR ((level)::text = ANY (ARRAY[('a1'::character varying)::text, ('a2'::character varying)::text, ('b1'::character varying)::text, ('b2'::character varying)::text])))),
     CONSTRAINT users_new_words_per_day_check CHECK (((new_words_per_day IS NULL) OR ((new_words_per_day >= 1) AND (new_words_per_day <= 100)))),
@@ -2355,6 +2356,7 @@ ALTER TABLE ONLY public.vocabulary_collocations
 SET search_path TO "$user", public;
 
 INSERT INTO "schema_migrations" (version) VALUES
+('20261128090001'),
 ('20261114220002'),
 ('20261114220001'),
 ('20261114210001'),
