@@ -4,7 +4,7 @@ require "rails_helper"
 # These do not prove the English is right; they catch broken references, missing fields and inconsistent data.
 RSpec.describe "Seed content" do
   root = Rails.root.join("db/seeds")
-  files = %w[it_vocabulary it_vocabulary_2 it_vocabulary_3 it_vocabulary_4 it_vocabulary_5].map { |f| YAML.load_file(root.join("#{f}.yml")) }
+  files = %w[it_vocabulary it_vocabulary_2 it_vocabulary_3 it_vocabulary_4 it_vocabulary_5 it_vocabulary_6].map { |f| YAML.load_file(root.join("#{f}.yml")) }
   words = files.flat_map { |d| d["words"] }
   categories = files.flat_map { |d| d["categories"].map { |c| c["slug"] } }
   collections = files.flat_map { |d| d["collections"] }
@@ -170,5 +170,12 @@ RSpec.describe "Seed content" do
         expect(questions.count { |q| q["seniorities"].include?(s) }).to be >= 15
       end
     end
+  end
+
+  it "gives toolkit phrases a known category, a translation, final punctuation and no duplicates" do
+    phrases = YAML.load_file(root.join("toolkit.yml"))["phrases"]
+    expect(phrases.reject { |p| ToolkitPhrase::CATEGORIES.include?(p["c"]) && p["en"].match?(/[.!?]\z/) && p["vi"].present? }).to be_empty
+    expect(phrases.map { |p| p["en"].downcase }.tally.select { |_, n| n > 1 }).to be_empty
+    expect(ToolkitPhrase::CATEGORIES - phrases.map { |p| p["c"] }).to be_empty
   end
 end

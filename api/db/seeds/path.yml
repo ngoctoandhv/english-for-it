@@ -73,3 +73,25 @@ units:
       steps: [ { words: oop-interview }, { scenario: oop-technical-interview }, quiz ] }
   - { slug: senior-interview, title: Senior Interview & System Design, level: b2, audiences: [interview], description: "Lead a system design discussion and talk about trade-offs like a senior engineer.",
       steps: [ { words: advanced-architecture }, { scenario: system-design-interview }, quiz ] }
+  - { slug: using-software, title: "Using Software", level: a1, description: "The words on every screen: browser, tab, settings, print, undo.",
+      steps: [ { words: using-software }, quiz ] }
+  - { slug: hardware-software, title: "Hardware & Software", level: a2, description: "The parts of a computer and the programs that run on it.",
+      steps: [ { words: hardware-software }, quiz ] }
+  - { slug: it-jobs, title: "Jobs in IT", level: a2, description: "People and roles in a technology company.",
+      steps: [ { words: it-jobs }, quiz ] }
+  - { slug: programming-basics, title: "Programming Basics", level: a2, audiences: [developer, qa], description: "Variables, loops, functions: talk about simple code.",
+      steps: [ { words: programming-basics }, quiz ] }
+  - { slug: algorithms-data-structures, title: "Algorithms & Data Structures", level: b1, audiences: [developer, interview], description: "Explain how a program stores and finds things.",
+      steps: [ { words: algorithms-data-structures }, quiz ] }
+  - { slug: networks-internet, title: "Networks & the Internet", level: b1, audiences: [devops, developer], description: "Routers, addresses and protocols: describe a connection problem.",
+      steps: [ { words: networks-internet }, quiz ] }
+  - { slug: staying-safe, title: "Staying Safe Online", level: b1, description: "Malware, phishing and privacy: warn people clearly.",
+      steps: [ { words: staying-safe }, quiz ] }
+  - { slug: data-information, title: "Working With Data", level: b1, audiences: [analyst, developer], description: "Tables, warehouses and reports: talk about data at work.",
+      steps: [ { words: data-information }, quiz ] }
+  - { slug: web-development, title: "Web Development", level: b1, audiences: [developer, interview], description: "From wireframe to hosting: describe how a website is made.",
+      steps: [ { words: web-development }, quiz ] }
+  - { slug: ai-machine-learning, title: "AI & Machine Learning", level: b2, audiences: [developer, analyst], description: "Discuss models, training and what AI can and cannot do.",
+      steps: [ { words: ai-machine-learning }, quiz ] }
+  - { slug: tech-verbs, title: "Tech Verbs & Adjectives", level: b1, description: "Precise words to describe what you did and how a system behaves.",
+      steps: [ { words: tech-verbs }, quiz ] }

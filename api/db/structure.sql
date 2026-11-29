@@ -261,8 +261,8 @@ CREATE TABLE public.interview_questions (
     status character varying DEFAULT 'draft'::character varying NOT NULL,
     created_at timestamp(6) without time zone NOT NULL,
     updated_at timestamp(6) without time zone NOT NULL,
-    CONSTRAINT interview_questions_status_check CHECK (((status)::text = ANY ((ARRAY['draft'::character varying, 'reviewed'::character varying, 'published'::character varying])::text[]))),
-    CONSTRAINT interview_questions_track_check CHECK (((track)::text = ANY ((ARRAY['general'::character varying, 'javascript'::character varying, 'react'::character varying, 'vue'::character varying, 'web'::character varying, 'database'::character varying, 'ruby'::character varying, 'api'::character varying, 'oop'::character varying, 'system_design'::character varying])::text[])))
+    CONSTRAINT interview_questions_status_check CHECK (((status)::text = ANY (ARRAY[('draft'::character varying)::text, ('reviewed'::character varying)::text, ('published'::character varying)::text]))),
+    CONSTRAINT interview_questions_track_check CHECK (((track)::text = ANY (ARRAY[('general'::character varying)::text, ('javascript'::character varying)::text, ('react'::character varying)::text, ('vue'::character varying)::text, ('web'::character varying)::text, ('database'::character varying)::text, ('ruby'::character varying)::text, ('api'::character varying)::text, ('oop'::character varying)::text, ('system_design'::character varying)::text])))
 );
 
 
@@ -822,7 +822,7 @@ CREATE TABLE public.toolkit_phrases (
     status character varying DEFAULT 'draft'::character varying NOT NULL,
     created_at timestamp(6) without time zone NOT NULL,
     updated_at timestamp(6) without time zone NOT NULL,
-    CONSTRAINT toolkit_phrases_category_check CHECK (((category)::text = ANY (ARRAY[('pr_feedback'::character varying)::text, ('standup'::character varying)::text, ('meeting'::character varying)::text, ('incident'::character varying)::text, ('email'::character varying)::text]))),
+    CONSTRAINT toolkit_phrases_category_check CHECK (((category)::text = ANY ((ARRAY['pr_feedback'::character varying, 'standup'::character varying, 'meeting'::character varying, 'incident'::character varying, 'email'::character varying, 'ask_help'::character varying, 'discuss_code'::character varying, 'tech_choice'::character varying, 'experience'::character varying])::text[]))),
     CONSTRAINT toolkit_phrases_status_check CHECK (((status)::text = ANY (ARRAY[('draft'::character varying)::text, ('reviewed'::character varying)::text, ('published'::character varying)::text])))
 );
 
@@ -2435,6 +2435,7 @@ ALTER TABLE ONLY public.vocabulary_collocations
 SET search_path TO "$user", public;
 
 INSERT INTO "schema_migrations" (version) VALUES
+('20261129090001'),
 ('20261128100001'),
 ('20261128090001'),
 ('20261114220002'),
