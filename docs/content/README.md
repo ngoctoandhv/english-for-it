@@ -69,7 +69,15 @@ Voice files generated with Kokoro. DRAFT: needs a native speaker's review; the C
 - `api/db/seeds/interview.yml`: 60 common interview questions with Vietnamese tips, model answers (EN/VI) and key phrases. Tracks: general/behavioral 14,
   JavaScript 7, React 6, Vue 4, HTML/CSS & web 4, database 6, Ruby on Rails 6, API 4, OOP 5, system design 4. By seniority: intern 20, fresher 37, junior 51, senior 41
   (a question can belong to several levels).
-- `it_vocabulary_5.yml`: 45 interview words (interview language, frontend, backend, OOP).
+- `it_vocabulary_5.yml`: 46 interview words (interview language, frontend, backend, OOP).
 - 6 mock-interview scenarios (fresher, behavioral, frontend, backend, OOP, senior system design), 2 interview listening lessons, and 6 path units with audience `interview`.
 - The content spec checks every key phrase appears in its model answer, every track is covered and each seniority has at least 15 questions.
 - DRAFT: model answers are examples, not the only correct answers. Technical content should be checked by a senior engineer; English by a native speaker.
+
+## Batch 6 (2026-11-29): general IT vocabulary and phrase patterns
+- `it_vocabulary_6.yml`: 199 words in 11 topics, each with a collection and a path unit (words + quiz).
+- `toolkit.yml`: 50 more phrases in 4 new categories (asking for help, talking about code, choosing technology, your experience); 99 in total.
+- Word and topic selection was guided by zendvn.com (367 words, 77 sentence patterns) and a wallstreetenglish.edu.vn article. Only the choice of words was
+  taken; definitions, IPA (American), examples, translations and phrases are our own. Words already in the app, very general words and rarely spoken terms
+  (names of sorting algorithms, POP, MAN...) were left out, and mistakes in the sources were not carried over.
+- DRAFT: not reviewed by a native speaker or an engineer.

@@ -54,3 +54,54 @@ phrases:
   - { c: email, en: "I apologize for the delay.", vi: "Tôi xin lỗi vì sự chậm trễ." }
   - { c: email, en: "Let me know if you have any questions.", vi: "Hãy cho tôi biết nếu bạn có câu hỏi nào." }
   - { c: email, en: "Looking forward to hearing from you.", vi: "Rất mong nhận được phản hồi của bạn." }
+  # Batch 2. DRAFT. Situations suggested by zendvn.com and wallstreetenglish.edu.vn; sentences are our own.
+  - { c: ask_help, en: "I keep getting this error. Have you seen it before?", vi: "Tôi liên tục gặp lỗi này. Bạn từng thấy nó chưa?" }
+  - { c: ask_help, en: "I'm stuck on this function. Could you take a look?", vi: "Tôi đang bí ở hàm này. Bạn xem giúp được không?" }
+  - { c: ask_help, en: "What I've tried so far is restarting the server and clearing the cache.", vi: "Những gì tôi đã thử là khởi động lại máy chủ và xóa bộ nhớ đệm." }
+  - { c: ask_help, en: "I expected a list, but I got an empty result.", vi: "Tôi mong nhận được một danh sách, nhưng kết quả lại rỗng." }
+  - { c: ask_help, en: "It works on my machine, but it fails on staging.", vi: "Trên máy tôi thì chạy, nhưng lên staging thì lỗi." }
+  - { c: ask_help, en: "How do I install this tool?", vi: "Tôi cài công cụ này như thế nào?" }
+  - { c: ask_help, en: "Does this app work on Android as well?", vi: "Ứng dụng này có chạy trên Android không?" }
+  - { c: ask_help, en: "Have you tried updating the driver?", vi: "Bạn đã thử cập nhật driver chưa?" }
+  - { c: ask_help, en: "Why don't we ask the helpdesk?", vi: "Sao mình không hỏi bộ phận hỗ trợ kỹ thuật?" }
+  - { c: ask_help, en: "Could you forward me that email, please?", vi: "Bạn chuyển tiếp email đó cho tôi được không?" }
+  - { c: ask_help, en: "Could you send me a reminder tomorrow morning?", vi: "Sáng mai bạn nhắc tôi được không?" }
+  - { c: ask_help, en: "That fixed it. Thanks for your help!", vi: "Được rồi. Cảm ơn bạn đã giúp!" }
+  - { c: discuss_code, en: "Let me walk you through what this code does.", vi: "Để tôi giải thích lần lượt đoạn mã này làm gì." }
+  - { c: discuss_code, en: "Why doesn't this work the way I expected?", vi: "Sao cái này không chạy như tôi mong đợi?" }
+  - { c: discuss_code, en: "I think the bug is somewhere in this function.", vi: "Tôi nghĩ lỗi nằm đâu đó trong hàm này." }
+  - { c: discuss_code, en: "What do you think of this approach?", vi: "Bạn nghĩ sao về cách làm này?" }
+  - { c: discuss_code, en: "A short comment here would make it easier to follow.", vi: "Thêm một chú thích ngắn ở đây sẽ dễ theo dõi hơn." }
+  - { c: discuss_code, en: "This query is slow. Is there a way to optimize it?", vi: "Truy vấn này chậm. Có cách nào tối ưu không?" }
+  - { c: discuss_code, en: "Caching this result could make the page much faster.", vi: "Lưu đệm kết quả này có thể giúp trang nhanh hơn nhiều." }
+  - { c: discuss_code, en: "We solved a similar problem in our last project.", vi: "Chúng tôi đã giải quyết một vấn đề tương tự ở dự án trước." }
+  - { c: discuss_code, en: "What happens if the input is empty?", vi: "Điều gì xảy ra nếu đầu vào rỗng?" }
+  - { c: discuss_code, en: "How should we handle this error?", vi: "Chúng ta nên xử lý lỗi này thế nào?" }
+  - { c: discuss_code, en: "We need a few people to try this feature before the release.", vi: "Chúng ta cần vài người dùng thử tính năng này trước khi phát hành." }
+  - { c: discuss_code, en: "Has anyone tested this with real data?", vi: "Đã có ai thử cái này với dữ liệu thật chưa?" }
+  - { c: tech_choice, en: "Which language would you recommend for this project?", vi: "Bạn khuyên dùng ngôn ngữ nào cho dự án này?" }
+  - { c: tech_choice, en: "What are the pros and cons of each option?", vi: "Ưu và nhược điểm của từng lựa chọn là gì?" }
+  - { c: tech_choice, en: "How about replacing the old library with this one?", vi: "Hay là mình thay thư viện cũ bằng cái này?" }
+  - { c: tech_choice, en: "Has anyone here used this framework before?", vi: "Ở đây có ai từng dùng framework này chưa?" }
+  - { c: tech_choice, en: "Perhaps we could use a simpler pattern here.", vi: "Có lẽ chúng ta có thể dùng một mẫu đơn giản hơn ở đây." }
+  - { c: tech_choice, en: "I'd rather start small and add more later.", vi: "Tôi muốn bắt đầu nhỏ rồi bổ sung sau." }
+  - { c: tech_choice, en: "I don't think that will scale.", vi: "Tôi không nghĩ cách đó mở rộng được." }
+  - { c: tech_choice, en: "It depends on how much traffic we expect.", vi: "Còn tùy chúng ta dự kiến bao nhiêu lưu lượng." }
+  - { c: tech_choice, en: "The main advantage is that it's easy to maintain.", vi: "Ưu điểm chính là nó dễ bảo trì." }
+  - { c: tech_choice, en: "The downside is that we would depend on one vendor.", vi: "Nhược điểm là chúng ta sẽ phụ thuộc vào một nhà cung cấp." }
+  - { c: tech_choice, en: "Let's build a quick prototype and compare.", vi: "Hãy làm nhanh một nguyên mẫu rồi so sánh." }
+  - { c: tech_choice, en: "I tried it last week, and it worked really well.", vi: "Tuần trước tôi đã thử và nó chạy rất tốt." }
+  - { c: experience, en: "What programming languages do you use most?", vi: "Bạn dùng ngôn ngữ lập trình nào nhiều nhất?" }
+  - { c: experience, en: "I mainly work with TypeScript and React.", vi: "Tôi chủ yếu làm việc với TypeScript và React." }
+  - { c: experience, en: "Have you worked with relational databases before?", vi: "Bạn từng làm việc với cơ sở dữ liệu quan hệ chưa?" }
+  - { c: experience, en: "Yes, I've used PostgreSQL for about two years.", vi: "Có, tôi đã dùng PostgreSQL khoảng hai năm." }
+  - { c: experience, en: "How familiar are you with Docker?", vi: "Bạn quen thuộc với Docker đến mức nào?" }
+  - { c: experience, en: "I know the basics, but I haven't used it in production.", vi: "Tôi biết cơ bản, nhưng chưa dùng trong môi trường thật." }
+  - { c: experience, en: "Could you tell me about a project you built from scratch?", vi: "Bạn kể về một dự án bạn xây từ đầu được không?" }
+  - { c: experience, en: "I was responsible for the payment integration.", vi: "Tôi phụ trách phần tích hợp thanh toán." }
+  - { c: experience, en: "How do you protect sensitive data in your applications?", vi: "Bạn bảo vệ dữ liệu nhạy cảm trong ứng dụng như thế nào?" }
+  - { c: experience, en: "We encrypt it and limit who has access.", vi: "Chúng tôi mã hóa và giới hạn người có quyền truy cập." }
+  - { c: experience, en: "What was the hardest part of that project?", vi: "Phần khó nhất của dự án đó là gì?" }
+  - { c: experience, en: "The hardest part was migrating the old data without downtime.", vi: "Phần khó nhất là chuyển dữ liệu cũ mà không làm gián đoạn dịch vụ." }
+  - { c: experience, en: "How do you usually track down a bug?", vi: "Bạn thường lần ra một lỗi như thế nào?" }
+  - { c: experience, en: "First I reproduce it, then I check the logs.", vi: "Đầu tiên tôi tái hiện lỗi, rồi kiểm tra log." }

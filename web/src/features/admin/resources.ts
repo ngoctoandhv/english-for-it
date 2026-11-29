@@ -177,7 +177,7 @@ RESOURCES.push({
     { label: "Status", value: (r) => str(r.status) },
   ],
   fields: [
-    { kind: "select", name: "category", label: "Category", required: true, options: ["pr_feedback", "standup", "meeting", "incident", "email"].map((v) => ({ value: v, label: v })) },
+    { kind: "select", name: "category", label: "Category", required: true, options: ["pr_feedback", "standup", "meeting", "incident", "email", "ask_help", "discuss_code", "tech_choice", "experience"].map((v) => ({ value: v, label: v })) },
     { kind: "textarea", name: "text_en", label: "English phrase", required: true },
     { kind: "textarea", name: "text_vi", label: "Vietnamese translation", required: true },
     { kind: "number", name: "position", label: "Position" },
